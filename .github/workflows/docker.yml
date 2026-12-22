@@ -1,8 +1,8 @@
 name: docker image
 
 on:
-  push:
-    branches: [main]
+  # fork 仓库没有 DockerHub 凭据，仅在需要时手动触发
+  workflow_dispatch:
 
 jobs:
   buildx:

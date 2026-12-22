@@ -9,6 +9,8 @@ permissions:
 
 env:
   CUSTOM_URL: https://sunj92.github.io/iptv-sources
+  # GitHub Actions Runner 可直接访问 raw.githubusercontent.com，不依赖第三方代理
+  CLOSE_SOURCE_PROXY: "true"
 
 jobs:
   build:

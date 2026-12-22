@@ -65,10 +65,16 @@ export const writeM3uToTxt = (name: string, f_name: string, m3u: string) => {
 export const mergeTxts = () => {
     const txts_p = path.resolve("m3u", "txt")
 
-    const files = fs.readdirSync(txts_p)
+    if (!fs.existsSync(txts_p)) {
+        fs.mkdirSync(txts_p, { recursive: true })
+    }
+
+    const files = fs
+        .readdirSync(txts_p)
+        .filter((f) => f !== "merged.txt")
 
     const txts = files
-        .map((d) => fs.readFileSync(path.join(txts_p, d).toString()))
+        .map((d) => fs.readFileSync(path.join(txts_p, d)))
         .join("\n")
 
     fs.writeFileSync(path.join(txts_p, "merged.txt"), txts)
@@ -77,7 +83,14 @@ export const mergeTxts = () => {
 export const mergeSources = () => {
     const sources_p = path.resolve("m3u", "sources")
 
-    const files = fs.readdirSync(sources_p)
+    // 所有源都走 rollback 时不会写出 sources 目录，这里兜底创建，避免 ENOENT 崩溃
+    if (!fs.existsSync(sources_p)) {
+        fs.mkdirSync(sources_p, { recursive: true })
+    }
+
+    const files = fs
+        .readdirSync(sources_p)
+        .filter((f) => f.endsWith(".json") && f !== "sources.json")
 
     const res = {
         name: "Sources",
