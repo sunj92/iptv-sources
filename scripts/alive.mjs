@@ -496,6 +496,9 @@ const main = async () => {
         console.error("[alive] 没有任何可用地址，判定为探测环境异常，退出且不发布")
         process.exit(1)
     }
+
+    // 显式退出：探测阶段的大量 keep-alive 连接会让 Node 进程继续驻留，导致 CI 步骤空等
+    process.exit(0)
 }
 
 main().catch((e) => {
