@@ -238,11 +238,17 @@ const probe = async (url, headers, timeout, retries) => {
             return { ok: false, cat: "dead", status }
         } catch (err) {
             clearTimeout(timer)
-            lastErr =
+            const isTimeout =
                 err?.name === "AbortError" || err?.name === "TimeoutError"
-                    ? "timeout"
-                    : err?.cause?.code || err?.code || err?.message || "error"
-            if (attempt < retries) await sleep(200)
+            lastErr = isTimeout
+                ? "timeout"
+                : err?.cause?.code || err?.code || err?.message || "error"
+            // 超时通常意味着主机不可达，不再重试；只对连接重置等瞬时网络错误重试
+            if (attempt < retries && !isTimeout) {
+                await sleep(200)
+                continue
+            }
+            break
         }
     }
     return { ok: false, cat: "dead", status: 0, error: lastErr }
