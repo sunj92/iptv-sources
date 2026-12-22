@@ -8,6 +8,9 @@ on:
 permissions:
   contents: write
 
+env:
+  CUSTOM_URL: https://sunj92.github.io/iptv-sources
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -31,6 +34,9 @@ jobs:
       - run: yarn build
       - run: yarn m3u
       - run: yarn matrix
+
+      - name: "Alive check"
+        run: node ./scripts/alive.mjs --concurrency 128 --timeout 6000 --retries 1
 
       - name: "Jekyll theme"
         run: mv ./_config.temp.yml ./m3u/_config.yml
