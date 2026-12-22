@@ -21,7 +21,9 @@ export const yuechan_live_sources: TSources = [
     {
         name: "YueChan-Live IPTV",
         f_name: "ycl_iptv",
-        url: "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+        // 2026-12-22 改用每日更新的 GNTV.m3u（160 条 http(s) 直连）；
+        // 原 IPTV.m3u 为 96 条北京联通 rtp 组播，公网不可用，CUTV.txt 与其完全重复
+        url: "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
         filter: yuechan_live_filter,
     },
 ]
