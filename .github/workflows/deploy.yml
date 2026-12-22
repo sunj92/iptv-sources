@@ -43,7 +43,7 @@ jobs:
         run: mv ./_config.temp.yml ./m3u/_config.yml
 
       - name: "Include verified simple list"
-        run: cp ./static/simple.m3u ./static/simple.txt ./m3u/
+        run: cp ./static/*.m3u ./static/*.txt ./m3u/
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
