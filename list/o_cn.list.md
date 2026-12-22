@@ -1,4 +1,4 @@
-# List for **iptv.org China**(Rollback)
+# List for **iptv.org China**
 
 > M3U: [o_cn.m3u](/o_cn.m3u), TXT: [o_cn.txt](/txt/o_cn.txt)
 
@@ -14,7 +14,7 @@
 | 8 | Beijing Satellite TV HD (1080p) | go.bkpcp.top | <http://go.bkpcp.top/mg/bjws> |
 | 9 | Bingtuan Satellite TV (540p) [Not 24/7] | IPv4 直链 | <http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8> |
 | 10 | Bread TV (720p) | video.bread-tv.com:8091 | <https://video.bread-tv.com:8091/hls-live24/online/index.m3u8> |
-| 11 | BRTV Kaku Childrens Channel | IPv4 直链 | <http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8> |
+| 11 | BRTV Kaku Childrens Channel (1080p) | IPv4 直链 | <http://221.120.140.115:8000/play/a01f> |
 | 12 | CCTV+ 1 (600p) [Not 24/7] | CCTV+ | <https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8> |
 | 13 | CCTV+ 2 (600p) [Not 24/7] | CCTV+ | <https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8> |
 | 14 | CCTV-1 (720p) | IPv4 直链 | <http://74.91.26.218:82/live/cctv1hd.m3u8> |
@@ -76,10 +76,10 @@
 | 70 | Guangdong Satellite TV | h5cul1yar48um3t.wcetv.com | <https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8> |
 | 71 | Guangxi Variety & Travel Channel | IPv4 直链 | <http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1> |
 | 72 | Guangzhou TV | tencentplaybusiness.gztv.com | <https://tencentplaybusiness.gztv.com/live/zonghes.m3u8> |
-| 73 | Guizhou TV (576p) | IPv4 直链 | <http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU> |
+| 73 | Guizhou TV (2160p) | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
 | 74 | Harbin Comprehensive News Channel | stream.hrbtv.net | <https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594> |
 | 75 | Harbin Movie Channel | stream.hrbtv.net | <https://stream.hrbtv.net/yspd/playlist.m3u8> |
-| 76 | Hebei TV (2160p) | event.pull.hebtv.com | <https://event.pull.hebtv.com/live/live101.m3u8> |
+| 76 | Hebei TV (540p) | restream.pdtvhd.com | <https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8> |
 | 77 | Hebi News Channel (480p) [Not 24/7] | pili-live-hls.hebitv.com | <http://pili-live-hls.hebitv.com/hebi/hebi.m3u8> |
 | 78 | Heilongjiang TV (1080p) | 中国移动江苏 | <http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8> |
 | 79 | Hezheng TV | IPv4 直链 | <http://117.156.28.119/270000001111/1110000149/index.m3u8> |
@@ -168,4 +168,4 @@
 | 162 | Zhejiang Minsheng Leisure | 浙江广播电视集团 | <rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790> |
 | 163 | Zhejiang Satellite TV (1080p) | IPv4 直链 | <http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8> |
 
-Updated at **Tue Dec 22 2026 02:47:50 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 22 2026 03:23:49 GMT+0000 (Coordinated Universal Time)**

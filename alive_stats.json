@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-12-22T03:39:42.508Z",
+  "elapsed_s": 938.7,
+  "concurrency": 128,
+  "timeout_ms": 6000,
+  "retries": 1,
+  "files": 15,
+  "entries": 12182,
+  "unique_urls": 11190,
+  "unique_alive": 1287,
+  "unique_blocked": 187,
+  "unique_dead": 9716,
+  "alive_entries": 1372,
+  "merged_alive": 1287,
+  "sources": {
+    "fmml_index": {
+      "total": 94,
+      "alive": 2,
+      "blocked": 5,
+      "html": 0,
+      "dead": 87,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "fmml_ipv6": {
+      "total": 82,
+      "alive": 14,
+      "blocked": 13,
+      "html": 0,
+      "dead": 55,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "fmml_itv": {
+      "total": 189,
+      "alive": 189,
+      "blocked": 0,
+      "html": 0,
+      "dead": 0,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "o_all": {
+      "total": 10497,
+      "alive": 1074,
+      "blocked": 168,
+      "html": 3,
+      "dead": 9237,
+      "skipped": 15,
+      "skipped_scheme": 14,
+      "skipped_private": 1,
+      "skipped_invalid": 0
+    },
+    "o_cn": {
+      "total": 163,
+      "alive": 39,
+      "blocked": 1,
+      "html": 3,
+      "dead": 114,
+      "skipped": 6,
+      "skipped_scheme": 6,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "o_s_cn": {
+      "total": 356,
+      "alive": 42,
+      "blocked": 2,
+      "html": 3,
+      "dead": 303,
+      "skipped": 6,
+      "skipped_scheme": 6,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "o_s_cn_112114": {
+      "total": 16,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 16,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "o_s_cn_cctv": {
+      "total": 14,
+      "alive": 12,
+      "blocked": 0,
+      "html": 0,
+      "dead": 2,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "o_s_cn_cgtn": {
+      "total": 12,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 12,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "q_bj_iptv_mobile": {
+      "total": 135,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 0,
+      "skipped": 135,
+      "skipped_scheme": 0,
+      "skipped_private": 135,
+      "skipped_invalid": 0
+    },
+    "q_bj_iptv_mobile_m": {
+      "total": 135,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 0,
+      "skipped": 135,
+      "skipped_scheme": 135,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "q_bj_iptv_unicom": {
+      "total": 135,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 0,
+      "skipped": 135,
+      "skipped_scheme": 0,
+      "skipped_private": 135,
+      "skipped_invalid": 0
+    },
+    "q_bj_iptv_unicom_m": {
+      "total": 135,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 0,
+      "skipped": 135,
+      "skipped_scheme": 135,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "y_g": {
+      "total": 123,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 123,
+      "skipped": 0,
+      "skipped_scheme": 0,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    },
+    "ycl_iptv": {
+      "total": 96,
+      "alive": 0,
+      "blocked": 0,
+      "html": 0,
+      "dead": 0,
+      "skipped": 96,
+      "skipped_scheme": 96,
+      "skipped_private": 0,
+      "skipped_invalid": 0
+    }
+  }
+}
