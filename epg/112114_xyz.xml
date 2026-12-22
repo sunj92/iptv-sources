@@ -55779,6 +55779,9 @@
 	<programme channel="newtv超级电视剧" start="20261222194100 +0800" stop="20261222202600 +0800">
 		<title lang="zh">16_扫毒风暴</title>
 	</programme>
+	<programme channel="newtv超级电视剧" start="20261222202600 +0800" stop="20261222211200 +0800">
+		<title lang="zh">17_扫毒风暴</title>
+	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
 	</channel>
@@ -56416,6 +56419,12 @@
 		<title lang="zh">15_欢颜</title>
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261222194700 +0800" stop="20261222201700 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222201700 +0800" stop="20261222205900 +0800">
+		<title lang="zh">16_欢颜</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222205900 +0800" stop="20261222212900 +0800">
 		<title lang="zh">珍膳私享特膳粉11期</title>
 	</programme>
 	<channel id="newtv精品体育">

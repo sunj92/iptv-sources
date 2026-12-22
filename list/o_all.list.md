@@ -10505,4 +10505,4 @@
 | 10499 | Adult Swim (720p) [Not 24/7;Geo-blocked] | turnerlive.warnermediacdn.com | <https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8> |
 | 10500 | Adult Swim West (720p) [Not 24/7;Geo-blocked] | turnerlive.warnermediacdn.com | <https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8> |
 
-Updated at **Tue Dec 22 2026 12:38:48 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 22 2026 13:26:29 GMT+0000 (Coordinated Universal Time)**
