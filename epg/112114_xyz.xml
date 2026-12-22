@@ -55581,6 +55581,9 @@
 	<programme channel="newtv超级综艺" start="20261222182400 +0800" stop="20261222194100 +0800">
 		<title lang="zh">全民畅舞</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261222194100 +0800" stop="20261222210800 +0800">
+		<title lang="zh">笑有新生2026</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55641,6 +55644,9 @@
 	<programme channel="newtv超级体育" start="20261222183000 +0800" stop="20261222193000 +0800">
 		<title lang="zh">实况录像-WTT总决赛2026 比赛 1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261222193000 +0800" stop="20261222213000 +0800">
+		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第17轮 (北京首钢 - 江</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -55682,6 +55688,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261222175200 +0800" stop="20261222194300 +0800">
 		<title lang="zh">偷天换日</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261222194300 +0800" stop="20261222221100 +0800">
+		<title lang="zh">封神第一部：朝歌风云</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -55766,6 +55775,9 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261222185500 +0800" stop="20261222194100 +0800">
 		<title lang="zh">15_扫毒风暴</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261222194100 +0800" stop="20261222202600 +0800">
+		<title lang="zh">16_扫毒风暴</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56399,6 +56411,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261222181800 +0800" stop="20261222190300 +0800">
 		<title lang="zh">14_欢颜</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222190300 +0800" stop="20261222194700 +0800">
+		<title lang="zh">15_欢颜</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222194700 +0800" stop="20261222201700 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
