@@ -19,7 +19,6 @@ CNN,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73
 BBC_News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 GB_News,https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
-ABC_News,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
 RT_News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 TV_Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
 NHK_World,https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
@@ -98,6 +97,7 @@ CCTV-17_农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-H
 CCTV-17_农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 东南卫视,http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 云南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 北京卫视,http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
@@ -128,6 +128,7 @@ CCTV-17_农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
 风云音乐,http://173.208.212.130:8181/1080p/fyyy.m3u8
 地方频道,#genre#
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
+看东方4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 经济生活,http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
 教科影院,http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
