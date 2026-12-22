@@ -16,8 +16,8 @@
  *
  * 用法：
  *   node scripts/alive.mjs [--dir m3u] [--out <dir>] [--concurrency 96]
- *                          [--timeout 6000] [--retries 1] [--only a,b]
- *                          [--no-merge] [--silent]
+ *                          [--host-concurrency 8] [--timeout 6000]
+ *                          [--retries 1] [--only a,b] [--no-merge] [--silent]
  */
 
 import fs from "node:fs"
@@ -67,6 +67,10 @@ const OUT = path.resolve(ROOT, String(arg("out", DIR)))
 const CONCURRENCY = Math.max(1, parseInt(arg("concurrency", "96"), 10) || 96)
 const TIMEOUT = Math.max(500, parseInt(arg("timeout", "6000"), 10) || 6000)
 const RETRIES = Math.max(0, parseInt(arg("retries", "1"), 10) || 0)
+const HOST_CONCURRENCY = Math.max(
+    1,
+    parseInt(arg("host-concurrency", "8"), 10) || 8
+) // 单主机最大并发，避免同一 CDN 被瞬间打满
 const ONLY = String(arg("only", ""))
     .split(",")
     .map((s) => s.trim())
@@ -311,7 +315,12 @@ const main = async () => {
             }
             const hd = getEntryHeaders(e)
             const key = `${e.url}|${hd.userAgent}|${hd.referrer}|${hd.origin}`
-            if (!tasks.has(key)) tasks.set(key, { url: e.url, headers: hd })
+            if (!tasks.has(key))
+                tasks.set(key, {
+                    url: e.url,
+                    headers: hd,
+                    host: u.hostname.toLowerCase(),
+                })
             list.push({ cat: "pending", key })
         }
         stats[name] = list
@@ -322,21 +331,48 @@ const main = async () => {
         `[alive] ${parsed.size} 个源 / ${totalEntries} 条频道 / ${orderedTasks.length} 个唯一地址待探测` +
             `（跳过 ${skippedEntries} 条：非 http 或内网地址）`
     )
-    log(`[alive] 并发=${CONCURRENCY} 超时=${TIMEOUT}ms 重试=${RETRIES}`)
+    log(
+        `[alive] 并发=${CONCURRENCY}(单主机≤${HOST_CONCURRENCY}) 超时=${TIMEOUT}ms 重试=${RETRIES}`
+    )
 
     const started = Date.now()
-    const results = new Map() // key -> { ok, cat, status }
+    const results = new Map() // key -> { ok, cat, status, error? }
     let done = 0
     let aliveCount = 0
-    let nextIdx = 0
     const total = orderedTasks.length
 
+    // 单主机并发信号量
+    const hostActive = new Map()
+    const hostWaiters = new Map()
+    const acquireHost = async (host) => {
+        while ((hostActive.get(host) || 0) >= HOST_CONCURRENCY) {
+            await new Promise((resolve) => {
+                const arr = hostWaiters.get(host) || []
+                arr.push(resolve)
+                hostWaiters.set(host, arr)
+            })
+        }
+        hostActive.set(host, (hostActive.get(host) || 0) + 1)
+    }
+    const releaseHost = (host) => {
+        hostActive.set(host, Math.max(0, (hostActive.get(host) || 1) - 1))
+        const arr = hostWaiters.get(host)
+        if (arr && arr.length) arr.shift()()
+    }
+
+    let nextIdx = 0
     const worker = async () => {
         while (true) {
             const i = nextIdx++
             if (i >= total) return
             const [key, t] = orderedTasks[i]
-            const r = await probe(t.url, t.headers, TIMEOUT, RETRIES)
+            await acquireHost(t.host)
+            let r
+            try {
+                r = await probe(t.url, t.headers, TIMEOUT, RETRIES)
+            } finally {
+                releaseHost(t.host)
+            }
             results.set(key, r)
             done++
             if (r.ok) aliveCount++
@@ -354,6 +390,49 @@ const main = async () => {
     await Promise.all(
         Array.from({ length: Math.min(CONCURRENCY, total) }, () => worker())
     )
+
+    // 二次复测：对非 o_all 源里“网络错误/超时”的失败地址再试一次，收敛偶发抖动
+    const retryKeys = new Set()
+    for (const [name, list] of Object.entries(stats)) {
+        if (name === "o_all") continue
+        for (const rec of list) {
+            if (rec.cat !== "pending") continue
+            const r = results.get(rec.key)
+            if (r && !r.ok && r.cat === "dead" && r.status === 0)
+                retryKeys.add(rec.key)
+        }
+    }
+    let recovered = 0
+    if (retryKeys.size > 0) {
+        const retryTasks = [...retryKeys].map((k) => [k, tasks.get(k)])
+        let ridx = 0
+        const retryWorker = async () => {
+            while (true) {
+                const i = ridx++
+                if (i >= retryTasks.length) return
+                const [key, t] = retryTasks[i]
+                await acquireHost(t.host)
+                let r
+                try {
+                    r = await probe(t.url, t.headers, TIMEOUT, 0)
+                } finally {
+                    releaseHost(t.host)
+                }
+                if (r.ok) {
+                    results.set(key, r)
+                    recovered++
+                }
+            }
+        }
+        await Promise.all(
+            Array.from({ length: Math.min(48, retryTasks.length) }, () =>
+                retryWorker()
+            )
+        )
+        log(
+            `[alive] 二次复测 ${retryKeys.size} 个网络失败地址，恢复可用 ${recovered} 个`
+        )
+    }
 
     /* ---------------- 汇总与写出 ---------------- */
 
@@ -389,6 +468,7 @@ const main = async () => {
         }
         // 按原始条目顺序重建
         const entryKeys = list
+        const deadDetail = {}
         for (let i = 0; i < p.entries.length; i++) {
             const e = p.entries[i]
             const rec = entryKeys[i]
@@ -407,8 +487,13 @@ const main = async () => {
                 alive.push(e)
             } else if (r.cat === "blocked") s.blocked++
             else if (r.cat === "html") s.html++
-            else s.dead++
+            else {
+                s.dead++
+                const code = r.status ? String(r.status) : r.error || "error"
+                deadDetail[code] = (deadDetail[code] || 0) + 1
+            }
         }
+        if (Object.keys(deadDetail).length > 0) s.dead_detail = deadDetail
         aliveEntriesTotal += alive.length
         reportSources[name] = s
 
@@ -464,6 +549,7 @@ const main = async () => {
         unique_alive: allAlive,
         unique_blocked: allBlocked,
         unique_dead: total - allAlive - allBlocked,
+        recovered_in_retry: recovered,
         alive_entries: aliveEntriesTotal,
         merged_alive: NO_MERGE ? null : mergedEntries.length,
         sources: reportSources,
