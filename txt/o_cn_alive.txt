@@ -3,7 +3,6 @@ BRTV_Kaku_Childrens_Channel_(1080p),http://221.120.140.115:8000/play/a01f
 CCTV-14_HD_(1080p),http://74.91.26.218:82/live/cctv14hd.m3u8
 General,#genre#
 CCTV-1_(720p),http://74.91.26.218:82/live/cctv1hd.m3u8
-CCTV-1_HD_(1080p),http://69.30.245.50/live/cctv1.m3u8
 CCTV-4K_HD_(1080p),http://198.204.240.250:82/live/cctv4k.m3u8
 Chaozhou_Public_Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 Jiangsu_City_Channel_(576p),http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
@@ -51,5 +50,7 @@ Classic,#genre#
 CCTV-Nostalgia_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 Documentary,#genre#
 CCTV-Weapon_&_Technology_(1080p),http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
+Documentary;Education,#genre#
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 Shop,#genre#
 Fengshang_Shopping_Channel_(1080p),http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
