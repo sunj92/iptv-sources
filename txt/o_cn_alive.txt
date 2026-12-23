@@ -50,7 +50,5 @@ Classic,#genre#
 CCTV-Nostalgia_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 Documentary,#genre#
 CCTV-Weapon_&_Technology_(1080p),http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-Documentary;Education,#genre#
-CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 Shop,#genre#
 Fengshang_Shopping_Channel_(1080p),http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
