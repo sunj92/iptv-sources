@@ -1,4 +1,36 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="CCTV1 综合" group-title="央视卫视",CCTV1 综合
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV10 科教" group-title="央视卫视",CCTV10 科教
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV11 戏曲" group-title="央视卫视",CCTV11 戏曲
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV12 社会与法" group-title="央视卫视",CCTV12 社会与法
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV13 新闻" group-title="央视卫视",CCTV13 新闻
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV14 少儿" group-title="央视卫视",CCTV14 少儿
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV15 音乐" group-title="央视卫视",CCTV15 音乐
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV17 农业农村" group-title="央视卫视",CCTV17 农业农村
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV2 财经" group-title="央视卫视",CCTV2 财经
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV3 综艺" group-title="央视卫视",CCTV3 综艺
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV4 中文国际" group-title="央视卫视",CCTV4 中文国际
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV5 体育" group-title="央视卫视",CCTV5 体育
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV6 电影" group-title="央视卫视",CCTV6 电影
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV7 国防军事" group-title="央视卫视",CCTV7 国防军事
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV8 电视剧" group-title="央视卫视",CCTV8 电视剧
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV9 纪录" group-title="央视卫视",CCTV9 纪录
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-name="CGTN" group-title="央视卫视",CGTN
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 tvg-name="CGTN英语" group-title="央视卫视",CGTN英语
@@ -9,16 +41,56 @@ https://0472.org/hls/cgtnx.m3u8
 https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-name="三沙卫视" group-title="央视卫视",三沙卫视
 https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="央视卫视",东南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="央视卫视",东方卫视
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="央视卫视",云南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="央视卫视",北京卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" group-title="央视卫视",吉林卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="央视卫视",四川卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="央视卫视",天津卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央视卫视",安徽卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="央视卫视",山东卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="央视卫视",山西卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="央视卫视",广东卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="央视卫视",广西卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央视卫视",江苏卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="央视卫视",江西卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="央视卫视",河北卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="央视卫视",河南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="央视卫视",浙江卫视
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="央视卫视",海南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央视卫视",深圳卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央视卫视",湖北卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="央视卫视",湖南卫视
-http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="央视卫视",贵州卫视
-http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="明珠台" group-title="港台",明珠台
-http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="央视卫视",辽宁卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="央视卫视",重庆卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="央视卫视",黑龙江卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 tvg-name="南京科教" group-title="地方",南京科教
 https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 #EXTINF:-1 tvg-name="南宁文旅" group-title="地方",南宁文旅
@@ -33,10 +105,6 @@ https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-name="Astro AEC" group-title="国际",Astro AEC
 https://cdn3.indevs.in/stream/live/aec/
-#EXTINF:-1 tvg-name="Astro AOD" group-title="国际",Astro AOD
-https://cdn3.indevs.in/stream/live/aod/
-#EXTINF:-1 tvg-name="Astro 欢喜台" group-title="国际",Astro 欢喜台
-https://cdn3.indevs.in/stream/live/hxt/
 #EXTINF:-1 tvg-name="Astro 爱奇艺" group-title="国际",Astro 爱奇艺
 https://cdn3.indevs.in/stream/live/iqiyi/
 #EXTINF:-1 tvg-name="BX Culture" group-title="国际",BX Culture
@@ -52,23 +120,9 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-name="The First" group-title="国际",The First
 https://thefirst-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CW Forever" group-title="影视",CW Forever
-https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
-#EXTINF:-1 tvg-name="Comedy TV" group-title="影视",Comedy TV
-https://ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-name="LG 1" group-title="影视",LG 1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D&app_store_url=%5BAPP_STOREURL%5D&app_name=%5BAPP_NAME%5D&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=%5BDEVICE_MAKE%5D&device_model=%5BDEVICE_MODEL%5D&device_os=html5&consent=%5BGDPR_CONSENT%5D&gdpr=%5BGDPR%5D&gender=not_specified&yob=0&livestream=1&custom_param_0=%5BDEVICE_MODEL%5D&custom_param_1=tv&custom_param_2=%5BDEVICE_MAKE%5D&custom_param_3=%5BDEVICE_ID%5D&custom_param_4=lg_channels&custom_param_5=html5&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D
-#EXTINF:-1 tvg-name="LG 1 Spotlight" group-title="影视",LG 1 Spotlight
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D&app_store_url=%5BAPP_STOREURL%5D&app_name=%5BAPP_NAME%5D&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=%5BDEVICE_MAKE%5D&device_model=%5BDEVICE_MODEL%5D&device_os=html5&consent=%5BGDPR_CONSENT%5D&gdpr=%5BGDPR%5D&gender=not_specified&yob=0&livestream=1&custom_param_0=%5BDEVICE_MODEL%5D&custom_param_1=tv&custom_param_2=%5BDEVICE_MAKE%5D&custom_param_3=%5BDEVICE_ID%5D&custom_param_4=lg_channels&custom_param_5=html5&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D
-#EXTINF:-1 tvg-name="Sony One Comedy HITS" group-title="影视",Sony One Comedy HITS
-https://9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-802-UK-SONYONECOMEDYHITS-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-name="Sony One Dragons' Den" group-title="影视",Sony One Dragons' Den
-https://5dae1f2dfec54d8f9992b7d2ac0bc627.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-810-UK-SONYONEDRAGONSDEN-LG_UK/playlist.m3u8
-#EXTINF:-1 tvg-name="TVB星河" group-title="影视",TVB星河
-https://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-name="天映频道" group-title="影视",天映频道
-https://cdn3.indevs.in/stream/live/typd/
-#EXTINF:-1 tvg-name="Kartoon Channel" group-title="少儿",Kartoon Channel
-https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="LG 1 Film" group-title="影视",LG 1 Film
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15465&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]
 #EXTINF:-1 tvg-name="福州少儿" group-title="少儿",福州少儿
 https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Documentary" group-title="文旅",CGTN Documentary
@@ -77,6 +131,8 @@ https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-name="南京十八·生活" group-title="江苏",南京十八·生活
 https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+#EXTINF:-1 tvg-name="南京教育科技" group-title="教育",南京教育科技
+https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
 #EXTINF:-1 tvg-name="南京文旅纪录" group-title="江苏",南京文旅纪录
 https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="江苏",南京新闻综合
@@ -93,8 +149,6 @@ https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp%3BtxSecret
 https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 #EXTINF:-1 tvg-name="扬州新闻" group-title="江苏",扬州新闻
 https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
-#EXTINF:-1 tvg-name="扬州民生" group-title="江苏",扬州民生
-https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
 #EXTINF:-1 tvg-name="晋江电视台" group-title="福建",晋江电视台
 https://live.ijjnews.com/jjtv/sd/live.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合" group-title="吉林",松原新闻综合
@@ -103,10 +157,6 @@ https://stream2.jlntv.cn/sytv/sd/live.m3u8
 https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
 #EXTINF:-1 tvg-name="梅州客家生活" group-title="广东",梅州客家生活
 https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8
-#EXTINF:-1 tvg-name="江都频道" group-title="江苏",江都频道
-https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
-#EXTINF:-1 tvg-name="洛阳新闻综合" group-title="河南",洛阳新闻综合
-https://live.lytv.com.cn/live/LYTV1.m3u8
 #EXTINF:-1 tvg-name="浙江国际" group-title="浙江",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" group-title="浙江频道",浙江少儿
