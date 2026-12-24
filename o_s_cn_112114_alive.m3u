@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="",douyu8
-http://epg.112114.xyz/douyu/4332
-#EXTINF:-1 tvg-id="",douyu9
-http://epg.112114.xyz/douyu/6140589
-#EXTINF:-1 tvg-id="",douyu15
-http://epg.112114.xyz/douyu/8770422
 #EXTINF:-1 tvg-id="",douyu19
 http://epg.112114.xyz/douyu/747764
 #EXTINF:-1 tvg-id="",douyu20
