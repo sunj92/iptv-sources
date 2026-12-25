@@ -86,6 +86,7 @@ CCTV-6,https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 CCTV-6_HD_(1080p),http://69.30.245.50/live/cctv6.m3u8
 CCTV-Storm_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 CCTV-The_First_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+Celestial_Classic_Movies,http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 Celestial_Movies_(576i),http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 Charge!_(1080p),https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 CHC_Action_(1080p),http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
@@ -1000,7 +1001,7 @@ Canal_7_Boaco_(1080p)_[Not_24/7],https://cdn.amixtv.com/c7boaco/index.m3u8
 Canal_7_Neuquen_(1080p),https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 Canal_7_Talanga_Vision_(720p),https://amixtv.com:8081/talangavision/index.m3u8
 Canal_7_TeleValencia_(576p),https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
-Canal_8_(720p)_[Not_24/7],https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+Canal_8_(Costa_Rica)_(720p)_[Not_24/7],https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 Canal_8_C&C_Producciones,https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
 Canal_8_Catacaos_(720p)_[Not_24/7],https://live.obslivestream.com/canal8/index.m3u8
 Canal_8_San_Juan_(720p)_[Not_24/7],https://live20.bozztv.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8
@@ -1344,6 +1345,7 @@ Dragon_TV_International,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fd
 Drochia_TV_(1080p),http://89.41.66.141:8000/tvdrochia
 DRTV_(1080p),https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
 DRTV_International,https://vps122407.serveur-vps.net/hls/drtv.m3u8
+DTV_(Honduras)_(720p),https://streaming.onnethn.com/DTV/index.m3u8
 DTV_Den_Bosch_(1080p),https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 DTV_Maashorst_(1080p),https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
 DTV_Oss_&_Bernheze_(1080p),https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
@@ -2810,6 +2812,7 @@ TV_Canal_72,https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 TV_Canindeyu_(1080p),https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 TV_Caravelas_(1080p),https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 TV_Centro_HD_(720p),https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+TV_Chile_(1080p),https://streaming.onnethn.com/TV_CHILE/index.m3u8
 TV_Color_Canal_36_(720p),https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 TV_Comunitaria_(360p),https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 TV_Cosmos_(720p),https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
@@ -4633,7 +4636,7 @@ TRT_Arabi_(1080p)_[Not_24/7],https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 TRT_Haber_(720p),https://tv-trthaber.medya.trt.com.tr/master.m3u8
 TRT_World_(720p),https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 TRT_World_HD,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
-TSi,http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
+TSi_(720p),https://streaming.onnethn.com/TSI/index.m3u8
 TSN_TeleSondrio_News_(480p)_[Not_24/7],https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
 TTV_News,https://live.wcetv.com/hls/master-ttvnews.m3u8
 TurkHaber_TV_(1080p),https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
@@ -6480,7 +6483,6 @@ Discovery_Theater_Latin_America_(1080p),http://181.224.200.5:2277/play/a0bj/inde
 Disha_TV_(396p),https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8
 Documentary_Humanities_Channel_(1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dong_Nai_TV_3_(720p),https://dethich.pw/dongnai3/index.m3u8
-DTV_(Hungary)_(720p)_[Not_24/7],http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
 Dungeon_TV_(720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 Dunhuang_TV_(1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
 EBC_Variety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
