@@ -1,78 +1,82 @@
 {
-  "generated_at": "2026-12-25T00:03:23.588Z",
-  "elapsed_s": 694.2,
+  "generated_at": "2026-12-25T04:10:43.095Z",
+  "elapsed_s": 750.4,
   "concurrency": 192,
   "timeout_ms": 6000,
   "retries": 1,
   "files": 15,
-  "entries": 12127,
-  "unique_urls": 11206,
-  "unique_alive": 1581,
-  "unique_blocked": 67,
-  "unique_dead": 9558,
-  "recovered_in_retry": 133,
-  "alive_entries": 1679,
-  "merged_alive": 1581,
+  "entries": 12137,
+  "unique_urls": 11216,
+  "unique_alive": 1551,
+  "unique_blocked": 62,
+  "unique_dead": 9603,
+  "recovered_in_retry": 127,
+  "alive_entries": 1651,
+  "merged_alive": 1551,
   "sources": {
     "fmml_index": {
       "total": 94,
       "alive": 2,
-      "blocked": 5,
+      "blocked": 3,
       "html": 0,
-      "dead": 87,
+      "dead": 89,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
         "404": 45,
-        "ENOTFOUND": 2,
-        "timeout": 21,
-        "ECONNREFUSED": 19
+        "timeout": 13,
+        "ECONNREFUSED": 30,
+        "ENOTFOUND": 1
       }
     },
     "fmml_ipv6": {
       "total": 82,
-      "alive": 14,
-      "blocked": 13,
+      "alive": 7,
+      "blocked": 6,
       "html": 0,
-      "dead": 55,
+      "dead": 69,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "ENETUNREACH": 55
+        "ENETUNREACH": 55,
+        "timeout": 14
       }
     },
     "fmml_itv": {
       "total": 189,
-      "alive": 189,
+      "alive": 180,
       "blocked": 0,
       "html": 0,
-      "dead": 0,
+      "dead": 9,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
-      "skipped_invalid": 0
+      "skipped_invalid": 0,
+      "dead_detail": {
+        "timeout": 9
+      }
     },
     "o_all": {
-      "total": 10376,
-      "alive": 1219,
-      "blocked": 48,
+      "total": 10386,
+      "alive": 1213,
+      "blocked": 52,
       "html": 3,
-      "dead": 9091,
+      "dead": 9103,
       "skipped": 15,
       "skipped_scheme": 14,
       "skipped_private": 1,
       "skipped_invalid": 0,
       "dead_detail": {
         "400": 14,
-        "404": 77,
+        "404": 73,
         "441": 1,
         "502": 4,
         "503": 7,
-        "timeout": 8963,
+        "timeout": 8979,
         "fetch failed": 2,
         "ECONNREFUSED": 18,
         "UND_ERR_SOCKET": 2,
@@ -82,32 +86,32 @@
     },
     "o_cn": {
       "total": 164,
-      "alive": 38,
+      "alive": 40,
       "blocked": 0,
       "html": 3,
-      "dead": 117,
+      "dead": 115,
       "skipped": 6,
       "skipped_scheme": 6,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "timeout": 115,
+        "timeout": 113,
         "ECONNREFUSED": 1,
         "fetch failed": 1
       }
     },
     "o_s_cn": {
       "total": 357,
-      "alive": 41,
+      "alive": 42,
       "blocked": 1,
       "html": 3,
-      "dead": 306,
+      "dead": 305,
       "skipped": 6,
       "skipped_scheme": 6,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "timeout": 300,
+        "timeout": 299,
         "ECONNREFUSED": 2,
         "fetch failed": 3,
         "UND_ERR_SOCKET": 1
@@ -201,31 +205,31 @@
     },
     "y_g": {
       "total": 123,
-      "alive": 18,
+      "alive": 12,
       "blocked": 0,
       "html": 0,
-      "dead": 105,
+      "dead": 111,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "timeout": 105
+        "timeout": 111
       }
     },
     "ycl_iptv": {
       "total": 160,
-      "alive": 146,
+      "alive": 143,
       "blocked": 0,
-      "html": 1,
-      "dead": 13,
+      "html": 2,
+      "dead": 15,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
         "404": 1,
-        "timeout": 12
+        "timeout": 14
       }
     }
   }
