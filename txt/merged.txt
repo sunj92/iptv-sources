@@ -3455,7 +3455,7 @@ VR_Canal_21_Nasca_(720p),https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playl
 VSCTV_(1080p),https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8
 VTV_Canal_32_(1080p),https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8
 VTV_Mor_(360p),https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
-Waffi_TV_(240p),https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8
+Waffi_TV_(1080p),https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8
 Waldivision_Internacional,https://media.streambrothers.com:19360/8308/8308.m3u8
 Wan_Luo_TV_(576p),https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8
 WAPA-TV_4.1_(1080p)_[Not_24/7],https://wapa.hostless.app/WAPA-TV-4-1.m3u8
@@ -4231,7 +4231,7 @@ Aaj_Ki_Khabar_(1080p),https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 Aaj_News_(576p),http://115.42.65.142:9981/stream/channelid/750987367
 Aaj_Tak_(720p),https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
 Aaj_Tak_HD_(1080p),https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
-Abante_TV_(1080p),https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
+Abante_News_TV_(1080p),https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 Abb_Takk_(576p),http://115.42.65.142:9981/stream/channelid/852828604
 ABC_News_(Australia)_(720p),https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 ABC_News_Live_1_(1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
@@ -9215,6 +9215,7 @@ SOS_Docteur_TV_(480p)_[Not_24/7],https://wmoy82n4y2a7-hls-live.5centscdn.com/sos
 Superyacht_TV_(1080p),https://sy.wns.live/hls/stream.m3u8
 The_Design_Network_(1080p),https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 The_Jamie_Oliver_Channel_(1080p),https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
+TLC_(India)_HD_(1080p),http://45.251.32.131:8096/TLC_HD/index.m3u8
 TLC_Arabia_(1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 TLC_Latin_America_(1080p),http://38.134.250.110:8000/play/a00n/index.m3u8
 TLC_Latin_America_Brazil_(720p),http://79.127.238.228:14433
