@@ -4,11 +4,13 @@ TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 非凡新闻,http://167.88.62.43:64018/0.ts
 寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台,http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 中视菁采,http://167.88.62.43:64009/0.ts
 TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 TVBPlus,https://cdn3.indevs.in/stream/tvb/tvbp/
 天映频道,https://cdn3.indevs.in/stream/live/typd/
+星影台,http://173.208.234.146/live/nowxy.m3u8
 Astro_AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro_AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro_爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
@@ -30,10 +32,6 @@ NBC_News_Now,https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDI
 One_American_News,https://oneamericanews-roku-us.amagi.tv/playlistR1080p.m3u8
 CGTN,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 CGTN_Documentary,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-CGTN_Russian,https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-CGTN_Francais,https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-CGTN_Espanol,https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-CGTN_Arabic,https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 Trace_Sport_Stars,https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
@@ -98,6 +96,7 @@ CCTV-15_音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CC
 CCTV-16_奥林匹克,http://183.129.255.66:8480/hls/17/index.m3u8
 CCTV-17_农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV-17_农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 东南卫视,http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 云南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
@@ -121,13 +120,13 @@ CCTV-17_农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
 陕西卫视,http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-嘉佳卡通,http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 重温经典,http://8.138.7.223/tv/cwjd.php
 央视台球,http://173.208.212.130:8181/720p/ystq.m3u8
 怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
 风云足球,http://173.208.212.130:8181/720p/fyzq.m3u8
 风云音乐,http://173.208.212.130:8181/1080p/fyyy.m3u8
 地方频道,#genre#
+河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 看东方4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 经济生活,http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
