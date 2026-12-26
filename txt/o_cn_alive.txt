@@ -27,7 +27,6 @@ CCTV-8_(720p),http://74.91.26.218:82/live/cctv8hd.m3u8
 Undefined,#genre#
 CCTV-8K_HD_(1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-Culture_of_Quality_SD_(1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
-Xinjiang_TV_5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 Xinjiang_TV_8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 Music,#genre#
 CCTV-11_(720p),http://74.91.26.218:82/live/cctv11hd.m3u8
