@@ -19,6 +19,7 @@ Alankar_TV_(720p),https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
 Alfa_Dramas_(720p),https://av.hellasnet.tv/rst/alf/index.m3u8
 Allo_Cine_(1080p),https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 AMC_Europe_Poland_(720p),http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+AMC_Europe_Romania_(576i),https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
 AMC_Europe_Spain_(1080p),http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
 AMC_Latin_America_(1080p),http://138.121.15.230:9002/AMC/index.m3u8
 AMC_Thrillers_(1080p),https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
@@ -1387,7 +1388,7 @@ El_Toro_TV_(1080p),https://edge-nodo-002.streaming.hitcloser.net/eltorotv-stream
 El_Trece_Internacional_Latin_America,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 EL_TV_[Not_24/7],https://live.eltv.az/live/eltv/playlist.m3u8
 El_Watania_1_(1080i),https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
-El_Watania_2_(1080p),https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+El_Watania_2_(1080i),https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 Elche_7_TV_(576p),https://elche7tv.gestec-video.com/hls/canal2.m3u8
 Elhiwar_Ettounsi_TV_(720p),http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
 Elias_Pina_TV_(720p)_[Not_24/7],https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
@@ -3194,6 +3195,7 @@ Avang_TV_(1080p),https://hls.avang.live/hls/stream.m3u8
 AXS_TV_(576p),https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 Azahares_Radiovisual_Multimedia_(720p),https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 B4U_Music_(576p),http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
+Balcan_Music_TV_(576i),https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8
 Balle_Balle_(1080p),https://mcncdndigital.com/worldpunjabitv/index.m3u8
 Balle_Balle_HD_(1080p),https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
 Bandamax_(1080p),http://181.78.106.127:5000/play/ca064/index.m3u8
@@ -3596,6 +3598,7 @@ Radiofreccia_(1080p),https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S31
 Radiola_TV_(1080p),http://158.172.217.18:8000/play/a01k/index.m3u8
 Radionica_(720p),https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
 RadioNL_TV_(1080p)_[Not_24/7],https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
+Radyo_Gunes_(360p),https://hls.radyogunes.com/live-video/visual.m3u8
 Raj_Musix_Kannada_(576p),https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
 Raj_Musix_Malayalam_(576p),https://cdn.pishow.tv/ott/live/1073/master.m3u8
 Raj_Musix_Tamil_(1080p),https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
@@ -4936,6 +4939,7 @@ Discovery_Channel_Southeast_Asia_(720p),http://antm.dynu.net:14285/rtp/232.84.1.
 Discovery_Family_Middle_East_(1080p),http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 Discovery_World_(1080p),http://38.250.174.39:8199/play/a01i/index.m3u8
 Discovery_World_Brazil_(720p),http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+Diva_SD_(576i),https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 Drishya_TV_(576p),https://live.skystream.in/live/drishya5060/index.m3u8
 Drisya_News_Pala_(576p),https://live.skystream.in/live/DrisyaPala2924/index.m3u8
 Drisya_TV_(576p),https://live.skystream.in/live/drishyakarunagapally/index.m3u8
@@ -7396,7 +7400,6 @@ Vetta_24_(576p)_[Not_24/7],http://serv24.vintera.tv:8081/vetta/vetta_office/play
 VIA_TV,http://88.212.15.50/live/via_tv/index.m3u8
 Via_X_(576p),http://45.170.130.224:8000/play/a025/index.m3u8
 ViaMatele_(1080p),https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
-Viasat_Explore_(Ukraine)_(576p),http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 Viasat_Explore_Classic_(720p),https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
 Videoland_Max_TV,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
 Videolina_Sardegna_(404p)_[Not_24/7],http://livestreaming.videolina.it/live/Videolina/playlist.m3u8
@@ -7534,6 +7537,7 @@ Avatar:_La_Leyenda_de_Aang,https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
 Baby_Shark_TV_(1080p),https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 BabyFirst_(720p),https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 BabyFirst_Spanish_(1080p),http://168.196.127.137:6001/play/a06j/index.m3u8
+BabyTV_(576p),http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
 BabyTV_Latin_America_(1080p),http://38.44.109.41:8003/play/a0eh
 BabyTV_MENA_(720p),http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 BabyTV_Netherlands_(480p),http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
@@ -7685,7 +7689,6 @@ Nicktoons_(Czech_Republic),http://88.212.15.50/live/test_nicktoons/playlist.m3u8
 Nicktoons_(United_States)_CA,https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Nicktoons_Adria_(528p),http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8
 Nicktoons_Arabia_(1080i),http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-Nicktoons_Scandinavia_(576p),http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 Ninja_Kidz_TV_(1080p),https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
 NRK_Super_(1080i),https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8
 O_Reino_Infantil,https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
@@ -8507,7 +8510,7 @@ NESN_(1080p),http://23.237.104.106:8080/USA_NESN/index.m3u8
 NFL_Channel_(720p),https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 NFL_Network_(1080p),http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 NFL_RedZone_(1080p)_[Not_24/7],http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
-NHL_AntenaPlay_(576p)_[Not_24/7],https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
+NHL_AntenaPlay_(576p)_[Not_24/7],https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 NHL_Network_(1080p),http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 NHRA_TV_(1080p),https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 Olympic_Channel_(1080p),https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8
@@ -9319,6 +9322,7 @@ Autentic_History_(1080p),https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us
 Backstage_(1080p),https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
 BBC_Earth_Czechia,http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 BBC_Earth_Middle_East_(720p),http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+BBC_Earth_Romania_(576i),https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
 BBC_Earth_US_(1080p),https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
 BritBox_Mysteries_(1080p),https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 Canal+_Docs_(1080p),http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
@@ -9460,6 +9464,7 @@ The_Explorers_(1080p),https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f5
 TRT_Belgesel_(720p),https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 TV4_Fakta_(1080p),http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
 Unidentified_(1080p),https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
+Viasat_Explore_(Romania)_(576i),https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
 Viasat_History_(Hungary),http://193.33.39.108:9007/play/a00p
 Viasat_Nature_(Hungary),http://193.33.39.108:9000/play/a05r
 VICE_TV_(1080p),http://23.237.104.106:8080/USA_VICETV/index.m3u8
@@ -10255,6 +10260,7 @@ Cartoonito_Latin_America_(1080p),http://45.173.12.70:8000/play/a0hh
 Cartoonito_Latin_America_Brazil_(720p),https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 Cartoonito_Latin_America_Mexico_(720p),https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
 Cartoonito_MENA_(720p),http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+Cartoonito_MENA_Turkiye_(1080p),http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8
 Detective_Conan,https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
 Detective_Conan_France_(720p),https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
 Disney_Channel_Latin_America_(1080p),http://38.250.174.39:8199/play/a03h/index.m3u8
@@ -10673,6 +10679,9 @@ Zee_Alwan_(1080p),https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/t
 Entertainment;General;News,#genre#
 Red+_(1080p),https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
 TV_Natal_(1080p),http://185.228.163.146:8000/play/a01y/index.m3u8
+
+General;Movies;Series,#genre#
+REDE_SBC,https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 
 Animation;Classic,#genre#
 RetroCrush_(1080p),https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8

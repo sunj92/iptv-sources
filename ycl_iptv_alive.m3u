@@ -7,6 +7,8 @@ http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 http://167.88.62.43:64018/0.ts
 #EXTINF:-1 group-title="港台频道",ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+#EXTINF:-1 tvg-id="翡翠台" group-title="港台频道",翡翠台
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="明珠台" group-title="港台频道",明珠台
 http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="港台频道",中视菁采

@@ -3,6 +3,7 @@ TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 非凡新闻,http://167.88.62.43:64018/0.ts
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台,http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 中视菁采,http://167.88.62.43:64009/0.ts
 央视卫视,#genre#
