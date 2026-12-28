@@ -1450,7 +1450,7 @@ CBC_Television_CBKT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/204
 CBC_Television_CBLT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
 CBC_Television_CBMT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
 CBC_Television_CBNT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
-CBC_Television_CBOT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+CBC_Television_CBOT-DT,http://204.15.194.229:5004/auto/v5.1
 CBC_Television_CBRT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
 CBC_Television_CBUT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
 CBC_Television_CBWT-DT_(720p),https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
@@ -1527,6 +1527,7 @@ Cinturao_Verde,https://play.redecinturaoverde.com.br/playlist.m3u8
 City_of_Fairfield_Channel_26_(720p),https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8
 City_of_Loveland_TV_(1080p),https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8
 City_TV_Carlsbad_(720p),https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8
+Citytv,http://204.15.194.229:5004/auto/v57.1
 Citytv_Bogota_(1080p),http://138.121.15.230:9002/CITY-TV/index.m3u8
 CityTV_Lakewood_(720p),https://dlttx48mxf9m3.cloudfront.net/vod_clients/lakewood/live/ch1/video.m3u8
 Ciudad_TV_Resistencia_(720p),https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
@@ -2656,6 +2657,7 @@ Radio_y_Television_Marti_(720p),https://ocb-ingest.akamaized.net/hls/live/203703
 Radiocanal_(1080p),http://204.199.3.2/.m3u8
 Radiotele_(352p),http://linkrt.ddns.net:8080/hls/rtmorelia_MID.m3u8
 RadioTV_Oriente_(720p),https://live.obslivestream.com/tvoriente/index.m3u8
+Rai_Italia_North_Americas_(1080p),http://138.59.177.78:9999/play/a0gf/index.m3u8
 Rajdhani_TV_(1080p),https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 Rakosmente_TV_(720p),http://rakosmentetv.hu:8080/hls/rmtv.m3u8
 Raly_TV_(720p),https://cloudvideo.servers10.com:8081/8072/index.m3u8
@@ -4008,6 +4010,7 @@ Teleangol_Radio_(720p),https://pantera1-100gb-cl-movistar.dps.live/teleangolradi
 TeleHit_(1080p),http://186.148.196.100:8000/play/a01s
 Telehit_Musica,http://190.61.55.34:2401/play/a06t/index.m3u8
 TeleMusik_Senegal_(720p),https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8
+Teleritmo_(720p)_[Not_24/7],https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 Tequila_Music_TV,https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 Tezaur_TV_(576i),https://tezaurtv.md/stream/index.m3u8
 That's_70s_(720p),https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
@@ -4925,7 +4928,6 @@ Al-Jawadain_TV_(1080p)_[Not_24/7],https://live.aljawadain.org/live/aljawadaintv/
 Al-Mahdi_TV_(1080p),https://iptv.almahditv.com/almahditv/playlist.m3u8
 Al-Rafidain_TV_(720p)_[Not_24/7],https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
 Al-Sahat_TV_(720p),https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
-Al-Zahra_TV_Turkic_(720p),https://live.al-zahratv.com/live/playlist.m3u8
 Alabbassia_TV_(1080p),https://stream.alabbassia.com/live/alabbassia/index.m3u8
 Alcance_TV_(Mexico)_(720p),https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 Alerth_Alnabawi_Channel_(576p),http://82.212.74.2:8000/live/7307.m3u8
@@ -5221,12 +5223,8 @@ ICTV_(480p)_[Not_24/7],https://goliveafrica.media:9998/live/659a7f33bed3f/index.
 IeanJesus_Ecuador_(720p),https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 Iglesia_Del_Camino_(480p)_[Not_24/7],http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
 IIPC_TV_(720p),https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
-Imam_Hussein_TV_2_(1080p),http://ar.imamhossaintv.com/live/ih2.m3u8
-Imam_Hussein_TV_3_(1080p),http://en.imamhossaintv.com/live/ih3.m3u8
-Imam_Hussein_TV_4_(1080p),http://ur.imamhossaintv.com/live/ih4.m3u8
 Imam_Hussein_TV_5_(720p),http://live.al-zahratv.com/live/playlist.m3u8
 Imam_Hussein_TV_6_(1080p),http://live.imamhossaintv.com/live/ih6.m3u8
-IMAMHUSSEINTV1_(1080p),http://fa.imamhossaintv.com/live/ih1.m3u8
 Iman_TV_(480p),https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
 Immaculata_TV_(720p),https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/playlist.m3u8
 Impact_Channel_(1080p),https://5fe2654d6127d.streamlock.net/impactchannel/videoimpactchannel/playlist.m3u8
@@ -5261,6 +5259,7 @@ Joshua_TV_(720p),https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 Josue_TV_(1080p),https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
 Joy_TV_(1080p),https://ktismaservers.in:3412/live/joytvlive.m3u8
 Jubilo_TV_(720p),http://173.249.60.54/hls/jubilotv.m3u8
+JustGospel_TV_(720p),https://tv.justgospelrtv.co.za/hls/stream.m3u8
 K-TV_(720p),https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8
 Kabbalah_for_the_People_Israel_(504p)_[Not_24/7],https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
 Kalemeh_TV,https://klmhls.wns.live/hls/stream.m3u8
@@ -5822,7 +5821,6 @@ Canal_Alpha_Jura_(1080p),https://canalalphaju.vedge.infomaniak.com/livecast/ik:c
 Canal_Alpha_Neuchatel_(1080p)_[Not_24/7],https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
 Canal_do_Boi_(720p),http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 Canal_Latino_54_(360p),https://videostream.chileservidores.com:8081/latina/index.m3u8
-Canal_Once_(1080p),https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 Canal_Survision_Alerce_(720p),https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8
 Canale_8_(480p),http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
 Cancionero_TV_(360p),http://89.140.229.5/hls1/cancionero.m3u8
@@ -6093,7 +6091,6 @@ Rai_4_(576p),https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=74
 Rai_4_HD_(720p),http://team-tv.co:81/rai4/index.m3u8
 Rai_5_(576p),http://team-tv.co:81/rai5/index.m3u8
 Rai_Gulp_(1080p),http://5.180.164.197:8080/RAIGULP/index.m3u8
-Rai_Italia_North_Americas_(1080p),http://138.59.177.78:9999/play/a0gf/index.m3u8
 Rai_Storia_(1080p),http://team-tv.co:81/raistoria/index.m3u8
 Raia_TV_(720p)_[Not_24/7],https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8
 Rainbow_Ruby_(720p),https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
@@ -6468,7 +6465,6 @@ Telenord_(Argentina)_(1080p)_[Not_24/7],http://www.coninfo.net:1935/previsoratv/
 Telenova_(720p),https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
 TeleOnce_(1080p),https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 Telepavia_(720p),http://wms.shared.streamshow.it/telepavia/telepavia/playlist.m3u8
-Teleritmo_(720p)_[Not_24/7],https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 Telesambre_(504p),https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
 Teleselva_(720p),https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8
 Telesol_(1080p),https://cdn1.tvlin.net/open/telesol/playlist.m3u8
@@ -7798,6 +7794,7 @@ Chithiram_(576p),https://cdn.pishow.tv/ott/live/1243/master.m3u8
 CT_Decko_(1080p),http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
 Cufo,https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498
 DeA_Kids,http://185.227.34.104/stream/113/index.m3u8
+Discovery_Kids_(576p),http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 Discovery_Kids_Latin_America_(1080p),http://181.224.200.5:2277/play/a00o/index.m3u8
 Discovery_Kids_Latin_America_Brazil_(720p),https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 Discovery_Kids_Latin_America_Chile_(1080p),http://38.224.231.176:8000/play/a01j/index.m3u8
@@ -8484,7 +8481,7 @@ CCTV-Storm_Football_(1080p),http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=
 CDN_Deportes_(720p),https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 Claro_Sports_(1080p),http://45.171.64.30:6060/play/a00w/index.m3u8
 Colimdo_TV_(1080p),https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
-Combate_(720p),http://143.14.134.107/167/index.m3u8
+Combate_(1080p),https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
 Cricket_Gold_(1080p),https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 CT_Sport_(720p),http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 DAZN_Combat_(684p),https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
@@ -9314,7 +9311,7 @@ Avto24_(576p),http://185.121.1.163:8083/Avto24/index.m3u8
 Canal_Motor_(720p),https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 Cars.TV_(720p),https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
 City_Eden_AutoGid_[Not_24/7],https://cityeden.catcast.tv/content/47515/index.m3u8
-Discovery_Turbo_(Italy)_(1080p),https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+Discovery_Turbo_(India)_(576p),http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 Discovery_Turbo_Latin_America_(1080p),http://38.134.250.110:8000/play/a01y/index.m3u8
 Fierro_a_Fondo_TV_(1080p),http://45.70.201.81:8000/play/a00x/index.m3u8
 Garage_TV_Latin_America,https://stream1.sersat.com/hls/garagetv.m3u8
@@ -9398,6 +9395,7 @@ Documentary,#genre#
 Adventure_Earth_(1080p),https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 Al_Jazeera_Documentary_(1080p),https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 American_Heroes_Channel_(720p),http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+Animal_Planet_(India)_HD_(1080p),http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
 Animal_Planet_Latin_America_HD_(1080p),http://200.50.155.180:8010/play/animal/index.m3u8
 Archivos_Forenses,https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 Asharq_Documentary_(1080p),https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
@@ -9453,6 +9451,7 @@ ID,http://213.91.179.28:8000/play/a0c0
 Ink_Master,https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8
 Ink_Master_CA,https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
 Into_Crime_(1080p),https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
+Investigation_Discovery_(India)_HD_(1080p),http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
 Investigation_Discovery_Latin_America_(1080p),http://38.250.174.39:8199/play/a03f/index.m3u8
 Investigation_Discovery_Latin_America_South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 INWILD_(1080p),https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
@@ -9549,7 +9548,7 @@ Entertainment;General;Movies;Music,#genre#
 
 Science,#genre#
 .sci-fi_(576p),http://31.148.48.15/SONY_SCI_FI/index.m3u8
-Discovery_Science_(1080p),http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+Discovery_Science_(India)_(576p),http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8
 Discovery_Science_Latin_America_(720p),http://45.171.64.30:6060/play/a007/index.m3u8
 EXC_TV_(720p)_[Not_24/7],https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
 Ilm_va_Tabiat_(1080p),https://live.teleradiocom.tj/15/3m.m3u8
@@ -9712,7 +9711,7 @@ Vive_(576p),http://200.59.191.177:8000/play/a0l6/index.m3u8
 Vyas_Channel_(576p),https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 Wiki_TV_(720p),https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
 World_Channel_(1080p),https://world.lls.pbs.org/index.m3u8
-World_Channel_KOCE-TV,https://world.lls.pbs.org/index_720p.m3u8
+World_Channel_KOCE-TV_(720p),https://world.lls.pbs.org/index_720p.m3u8
 World_Channel_WGTV_(1080p),https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 WPS-TV_(360p),https://2-fss-2.streamhoster.com/pl_120/amlst:203530-1426406/playlist.m3u8
 XHUNES-TDT_(720p),https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
@@ -10373,6 +10372,17 @@ Education;General,#genre#
 Canal_FDR_(1080p),https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 DerryTV_23_(720p),https://livestream.telvue.com/derrynh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
+Culture;Education,#genre#
+Canal_Once_(1080p),https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+Ciftci_TV_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
+Classic_Arts_Showcase_(720p),https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+Jalisco_TV_(720p),https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
+Liceum_TV_(576p),http://193.225.32.62:8890/live.m3u8
+MCN6_Arts_Channel_(1080p)_[Not_24/7],https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_COMEDY.smil/Playlist.m3u8
+The_Indonesia_Channel_(1080p),https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+TVE_RS_(1080p),https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+Unisul_TV_(720p),https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
+
 Education;Lifestyle,#genre#
 Canal_Saude,https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 Doctor_(1080p),http://31.148.48.15/Doktor/index.m3u8
@@ -10411,16 +10421,6 @@ God_Stands_Kids_Club_TV_Urdu,https://online.godstands.tv:5443/WebRTCApp/streams/
 Koogi_TV_(1080p),https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 Logos_TV_Kids_(720p)_[Not_24/7],https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
 Sat_7_Kids_(1080p),https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
-
-Culture;Education,#genre#
-Ciftci_TV_(720p)_[Not_24/7],https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-Classic_Arts_Showcase_(720p),https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
-Jalisco_TV_(720p),https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
-Liceum_TV_(576p),http://193.225.32.62:8890/live.m3u8
-MCN6_Arts_Channel_(1080p)_[Not_24/7],https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_COMEDY.smil/Playlist.m3u8
-The_Indonesia_Channel_(1080p),https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
-TVE_RS_(1080p),https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-Unisul_TV_(720p),https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 
 Documentary;Series,#genre#
 City_Eden_KinoDok_[Not_24/7],https://cityeden.catcast.tv/content/38354/index.m3u8
@@ -11054,7 +11054,7 @@ Anshun_Comprehensive_News_Channel,https://hplayer1.juyun.tv/camera/154379194.m3u
 Beijing_Traffic_Radio_TV,http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
 Beijing_Youth_Radio,http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8
 Bread_TV面包台_(720p),https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-BRTV_Kaku_Childrens_Channel,http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+BRTV_Kaku_Childrens_Channel_(1080p),http://221.120.140.115:8000/play/a01f
 BRTV_北京卫视_(1080p),http://go.bkpcp.top/mg/bjws
 CCTV-1_(1080p),http://69.30.245.50/live/cctv1.m3u8
 CCTV-2_(720p),http://74.91.26.218:82/live/cctv2hd.m3u8
@@ -11078,24 +11078,32 @@ CCTV-16_(1080p),http://74.91.26.218:82/live/cctv16hd.m3u8
 CCTV-17_(1080p),http://74.91.26.218:82/live/cctv17hd.m3u8
 CETV1_(576p),http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 CETV2_(576p),http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 CGTN_(1080p),https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 CGTN_Documentary_(1080p),https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 CGTN_Spanish_(720p),http://45.165.82.19/test/index.m3u8
+Changsha_News_Channel,https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 Chaozhou_Public_Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 Chifeng_Comprehensive_News_Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 Chuxiong_News_Channel_[Not_24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
+CND_Film_Discovery_Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 CND_Film_Middle_School_Channel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 Dongguan_Comprehensive_News_Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 Dragon_TV_International,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 Foshan_News_TV,http://dslive.grtn.cn/fszh/sd/live.m3u8
+Fujian_Children's_Channel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 Fujian_Comprehensive_Channel,http://120.39.52.202:5140/福建综合
+Fujian_Straits_TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Golden_Eagle_Cartoon,http://1.24.190.98:10080/hls/51/index.m3u8
 Guangxi_Variety_&_Travel_Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 Guangzhou_TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-Harbin_Comprehensive_News_Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-Harbin_Movie_Channel,https://stream.hrbtv.net/yspd/playlist.m3u8
-Hebei_TV_(2160p),https://event.pull.hebtv.com/live/live101.m3u8
+Guizhou_TV_(2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+Harbin_Comprehensive_News_Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+Harbin_Movie_Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
+Hebei_TV_(540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Hunan_Economy_Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+Hunan_Entertainment_Channel,http://192.151.150.154/live/hnyl.m3u8
+Hunan_Politics_&_Law_Channel,https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 Hunan_TV_(2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 Jiangsu_Public_&_News_Channel,https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 Jiangxi_Children's_Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
@@ -11128,12 +11136,14 @@ Shuozhou_News_Comprehensive_Channel,rtmp://124.167.237.85:9935/live/xwzh2_sb
 Siping_TV,http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 Tonghua_TV_(1080p),http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 VOA美国之音_(1080p),https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+Xiamen_Star_TV_China,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 Xinjiang_TV_1,https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 Xinjiang_TV_2,http://110.153.180.106:55555/out_3/index.m3u8
 Xinjiang_TV_3,http://110.153.180.106:55555/out_2/index.m3u8
 Xinjiang_TV_8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 Xizang_TV_Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang_TV_Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+Yanbian_Cinese_Comprehensive_Channel_[Not_24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 Yichang_Sanxia_General_Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yichang_Sanxia_Travel_&_Life_Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 Zhejiang_Children's_Channel,rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
@@ -11394,15 +11404,7 @@ Zhejiang_TV_International,https://ali-m-l.cztv.com/channels/lantian/channel10/10
 黑龙卫视_(1080p),http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8
 黑龙江_(1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
 黑龙江卫_(1080p),http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
-Yanbian_Cinese_Comprehensive_Channel_[Not_24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
-CND_Film_Discovery_Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
-CCTV-4_America_(576p),https://cdnbarinas.tvzamora.com/cctv/index.m3u8
-Xinjiang_TV_5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-Xiamen_Star_TV_China,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
-Fujian_Children's_Channel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
-Fujian_Straits_TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
-Hunan_Entertainment_Channel,http://192.151.150.154/live/hnyl.m3u8
+Harbin_Lifestyle_Channel,http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 Undefined,#genre#
 douyu8,http://epg.112114.xyz/douyu/4332
 douyu9,http://epg.112114.xyz/douyu/6140589
