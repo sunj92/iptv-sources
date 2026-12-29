@@ -362,4 +362,4 @@
 | 356 | 黑龙江卫 (1080p) | IPv4 直链 | <http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv> |
 | 357 | Harbin Lifestyle Channel | livenew.bingchengxinwen.cn | <http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8> |
 
-Updated at **Tue Dec 29 2026 04:05:07 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 29 2026 08:22:35 GMT+0000 (Coordinated Universal Time)**
