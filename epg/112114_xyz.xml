@@ -16785,6 +16785,12 @@
 	<programme channel="咪咕综合体育" start="20261229144500 +0800" stop="20261229162000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第3轮 广东东阳光-浙江浙商证券</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261229162500 +0800" stop="20261229165000 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261229165000 +0800" stop="20261229165500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -56232,6 +56238,9 @@
 	<programme channel="newtv超级综艺" start="20261229154400 +0800" stop="20261229163400 +0800">
 		<title lang="zh">远山之约</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261229163400 +0800" stop="20261229175100 +0800">
+		<title lang="zh">越战越勇</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56384,6 +56393,9 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261229152500 +0800" stop="20261229161100 +0800">
 		<title lang="zh">11_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261229161100 +0800" stop="20261229165700 +0800">
+		<title lang="zh">39_大决战</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57008,6 +57020,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261229153000 +0800" stop="20261229161100 +0800">
 		<title lang="zh">30_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261229161300 +0800" stop="20261229164300 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261229164300 +0800" stop="20261229172500 +0800">
+		<title lang="zh">31_烽烟尽处（4K）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
