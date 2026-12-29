@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T12:09:07.555Z",
-  "elapsed_s": 693.6,
+  "generated_at": "2026-12-29T14:29:52.019Z",
+  "elapsed_s": 701.9,
   "concurrency": 192,
   "timeout_ms": 6000,
   "retries": 1,
   "files": 15,
-  "entries": 11839,
-  "unique_urls": 10917,
-  "unique_alive": 1237,
+  "entries": 11824,
+  "unique_urls": 10902,
+  "unique_alive": 1236,
   "unique_blocked": 66,
-  "unique_dead": 9614,
+  "unique_dead": 9600,
   "recovered_in_retry": 0,
-  "alive_entries": 1320,
-  "merged_alive": 1237,
+  "alive_entries": 1314,
+  "merged_alive": 1236,
   "sources": {
     "fmml_index": {
       "total": 94,
@@ -27,67 +27,67 @@
       "dead_detail": {
         "404": 45,
         "ENOTFOUND": 2,
-        "timeout": 17,
-        "ECONNREFUSED": 24
+        "timeout": 9,
+        "ECONNREFUSED": 32
       }
     },
     "fmml_ipv6": {
       "total": 82,
-      "alive": 14,
+      "alive": 6,
       "blocked": 13,
       "html": 0,
-      "dead": 55,
+      "dead": 63,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "ENETUNREACH": 55
+        "ENETUNREACH": 55,
+        "timeout": 8
       }
     },
     "fmml_itv": {
       "total": 189,
-      "alive": 186,
+      "alive": 184,
       "blocked": 0,
       "html": 0,
-      "dead": 3,
+      "dead": 5,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "timeout": 3
+        "timeout": 5
       }
     },
     "o_all": {
-      "total": 10088,
-      "alive": 1001,
+      "total": 10073,
+      "alive": 1009,
       "blocked": 48,
       "html": 3,
-      "dead": 9021,
+      "dead": 8998,
       "skipped": 15,
       "skipped_scheme": 14,
       "skipped_private": 1,
       "skipped_invalid": 0,
       "dead_detail": {
         "400": 7,
-        "404": 95,
-        "429": 292,
-        "500": 1,
+        "404": 88,
+        "429": 288,
         "503": 9,
         "530": 1,
-        "timeout": 8588,
-        "ERR_TLS_CERT_ALTNAME_INVALID": 3,
+        "timeout": 8579,
+        "ERR_TLS_CERT_ALTNAME_INVALID": 2,
         "fetch failed": 2,
-        "ECONNREFUSED": 22,
+        "ECONNREFUSED": 21,
         "CERT_HAS_EXPIRED": 1
       }
     },
     "o_cn": {
       "total": 164,
-      "alive": 37,
+      "alive": 38,
       "blocked": 0,
-      "html": 3,
+      "html": 2,
       "dead": 118,
       "skipped": 6,
       "skipped_scheme": 6,
@@ -101,16 +101,16 @@
     },
     "o_s_cn": {
       "total": 357,
-      "alive": 41,
+      "alive": 35,
       "blocked": 1,
-      "html": 3,
-      "dead": 306,
+      "html": 2,
+      "dead": 313,
       "skipped": 6,
       "skipped_scheme": 6,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "timeout": 300,
+        "timeout": 307,
         "ECONNREFUSED": 2,
         "fetch failed": 3,
         "UND_ERR_SOCKET": 1
@@ -218,16 +218,16 @@
     },
     "ycl_iptv": {
       "total": 160,
-      "alive": 27,
+      "alive": 28,
       "blocked": 0,
       "html": 2,
-      "dead": 131,
+      "dead": 130,
       "skipped": 0,
       "skipped_scheme": 0,
       "skipped_private": 0,
       "skipped_invalid": 0,
       "dead_detail": {
-        "timeout": 131
+        "timeout": 130
       }
     }
   }

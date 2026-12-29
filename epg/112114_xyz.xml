@@ -16809,6 +16809,9 @@
 	<programme channel="咪咕综合体育" start="20261229184500 +0800" stop="20261229213500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第20轮 深圳马可波罗-宁波町渥 直播</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261229214000 +0800" stop="20261229232000 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第17轮 曼联-诺丁汉森林</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16877,6 +16880,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261229184500 +0800" stop="20261229213500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第20轮 江苏肯帝亚-新疆广汇能源 直播</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261229214500 +0800" stop="20261229215500 +0800">
+		<title lang="zh">巨星面对面网球篇斯瓦泰克</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261229220000 +0800" stop="20261229000000 +0800">
+		<title lang="zh">小众项目-26/27赛季国际马联场地障碍世界杯 西欧联赛斯图加特站</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56223,6 +56232,12 @@
 	<programme channel="newtv超级综艺" start="20261229190800 +0800" stop="20261229202500 +0800">
 		<title lang="zh">你好时光 第二季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261229202500 +0800" stop="20261229215200 +0800">
+		<title lang="zh">笑有新生2026</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261229215200 +0800" stop="20261229225100 +0800">
+		<title lang="zh">跟着春晚游中国</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56286,6 +56301,9 @@
 	<programme channel="newtv超级体育" start="20261229193000 +0800" stop="20261229213000 +0800">
 		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第20轮 (深圳马可波罗 - 宁波町渥)</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261229213000 +0800" stop="20261229223500 +0800">
+		<title lang="zh">体育世界</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56327,6 +56345,12 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261229182800 +0800" stop="20261229194400 +0800">
 		<title lang="zh">说谎者游戏</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261229194400 +0800" stop="20261229211400 +0800">
+		<title lang="zh">拳霸3</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261229211400 +0800" stop="20261229223500 +0800">
+		<title lang="zh">武神苏乞儿之黄金海盗</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56408,6 +56432,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261229191300 +0800" stop="20261229195400 +0800">
 		<title lang="zh">04_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261229195400 +0800" stop="20261229203600 +0800">
+		<title lang="zh">05_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261229203600 +0800" stop="20261229211700 +0800">
+		<title lang="zh">06_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261229211700 +0800" stop="20261229220500 +0800">
+		<title lang="zh">25_故乡，别来无恙</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57053,6 +57086,18 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261229192700 +0800" stop="20261229195700 +0800">
 		<title lang="zh">美好生活7期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261229195700 +0800" stop="20261229204300 +0800">
+		<title lang="zh">面具背后04</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261229204500 +0800" stop="20261229211500 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261229211500 +0800" stop="20261229220000 +0800">
+		<title lang="zh">面具背后05</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261229220000 +0800" stop="20261229224600 +0800">
+		<title lang="zh">面具背后06</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
