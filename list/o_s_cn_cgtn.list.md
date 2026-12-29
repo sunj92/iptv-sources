@@ -17,4 +17,4 @@
 | 11 | Close-Up China (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8> |
 | 12 | Discovering China (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8> |
 
-Updated at **Tue Dec 29 2026 14:17:58 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 29 2026 21:58:42 GMT+0000 (Coordinated Universal Time)**
