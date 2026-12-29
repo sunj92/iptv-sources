@@ -1,3 +1,4 @@
+import { update } from "./priority.mjs"
 import { expandRoutes } from "./routes.mjs"
 import { readFileSync, writeFileSync } from "node:fs"
 import { spawnSync } from "node:child_process"
@@ -12,7 +13,7 @@ const report = process.argv[3] || "quality.json"
 
 async function get(url, limit) {
     const start = Date.now()
-    const r = await fetch(url, { signal: AbortSignal.timeout(16000), cache: "no-store" })
+    const r = await fetch(url, { signal: AbortSignal.timeout(22000), cache: "no-store" })
     if (!r.ok) throw Error("HTTP " + r.status)
     const chunks = []
     let size = 0
@@ -80,7 +81,7 @@ await Promise.all(Array.from({length:5},async()=>{
 // Recheck failures with less competition for bandwidth.
 const retry = results.flatMap((x,i) => x.ok ? [] : [i])
 cursor = 0
-await Promise.all(Array.from({length:2},async()=>{
+await Promise.all(Array.from({length:1},async()=>{
     while (cursor < retry.length) {
         const i = retry[cursor++]
         const initialReason = results[i].reason
@@ -91,4 +92,5 @@ const offline = [...new Set(rows.map(x => x.name))].filter(name => !results.some
 const summary = { total: rows.length, passed: results.filter(x=>x.ok).length, retried: retry.length, offline }
 console.log(summary)
 writeFileSync(report, JSON.stringify({checkedAt:new Date(),summary,results},null,2))
+if (process.argv[4]) update(process.argv[4],process.argv[2].replace(/\.txt$/,""),rows,results)
 if (!results.some(x=>x.ok)) process.exitCode = 1
