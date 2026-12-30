@@ -1,12 +1,12 @@
 import { readFileSync, writeFileSync, renameSync, existsSync, mkdirSync } from "node:fs"
 import { join } from "node:path"
 import { createHash } from "node:crypto"
-import { groupRoutes } from "./routes.mjs"
+import {canonical,regional,groupedTxt} from "./regions.mjs"
 
 const key = (name,url) => createHash("sha256").update(name+"\n"+url).digest("hex")
 
 export function rank(text, rows, results, previous={}) {
-    const lines=text.trim().split(/\r?\n/)
+    const lines=canonical(text)
     if (!rows.length || lines.length!==rows.length*2+1 || results.length!==rows.length)
         throw Error("Incomplete playlist or report")
     const channels=new Map(), state={}
@@ -27,7 +27,7 @@ export function rank(text, rows, results, previous={}) {
         if (!channels.has(name)) channels.set(name,[])
         channels.get(name).push({id,meta,url,priority,ok:r.ok,route,recovering,height,ratio})
     }
-    const m=["#EXTM3U"], t=[], status=["频道,原线路,当前顺位,检测状态,连续失败次数,高度,下载耗时占比,域名"]
+    const m=["#EXTM3U"], status=["频道,原线路,当前顺位,检测状态,连续失败次数,高度,下载耗时占比,域名"]
     for(const [name,items] of channels) {
         const live=items.some(x=>x.ok)
         // Keep the full channel available when all routes fail together.
@@ -41,10 +41,10 @@ export function rank(text, rows, results, previous={}) {
             const label=x.ok ? (x.recovering?"恢复":"通过") : (hidden?"暂停":"异常")
             status.push([name,x.route,hidden?"":++order,label,state[x.id].failures,
                 Number.isFinite(x.height)?x.height:"",x.ratio?.toFixed(3)??"",new URL(x.url).hostname].join(","))
-            if (!hidden) { m.push(x.meta,x.url); t.push(name+","+x.url) }
+            if (!hidden) { m.push(x.meta,x.url) }
         }
     }
-    return {state,csv:"\ufeff"+status.join("\r\n")+"\r\n",m3u:m.join("\n")+"\n",txt:groupRoutes(t).join("\n")+"\n"}
+    return {state,csv:"\ufeff"+status.join("\r\n")+"\r\n",...regional(m.join("\n"),new Map(rows.map((r,i)=>[r.url,results[i]])))}
 }
 
 export function update(dir, base, rows, results) {
@@ -54,7 +54,7 @@ export function update(dir, base, rows, results) {
     const prev=existsSync(history)?JSON.parse(read(history)):{}
     const next=rank(read(base+".m3u"),rows,results,prev)
     if (!results.some(r=>r.ok)) return
-    for (const [name,value] of [["status.csv",next.csv],["simple.txt",next.txt],["simple.m3u",next.m3u],["priority.json",JSON.stringify(next.state,null,2)]]) {
+    for (const [name,value] of [["status.csv",next.csv],["simple.txt",next.txt],["simple-groups.txt",groupedTxt(next.m3u)],["simple.m3u",next.m3u],["priority.json",JSON.stringify(next.state,null,2)]]) {
         const path=join(dir,name)
         writeFileSync(path+".tmp",value)
         renameSync(path+".tmp",path)

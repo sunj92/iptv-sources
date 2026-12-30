@@ -1,3 +1,4 @@
+import {canonical} from "./regions.mjs"
 import test from "node:test"
 import assert from "node:assert/strict"
 import {readFileSync} from "node:fs"
@@ -13,7 +14,7 @@ test("group unique addresses in primary order", () => {
 
 test("simple formats agree on every name and route", () => {
     const lines = ext => readFileSync(new URL("../static/simple."+ext,import.meta.url),"utf8").trim().split(/\r?\n/)
-    const m = lines("m3u")
+    const m = canonical(lines("m3u").join("\n"))
     const flat = expandRoutes(lines("txt"))
     assert.equal(m.length, 1+2*flat.length)
     flat.forEach(({name,url},i)=>{

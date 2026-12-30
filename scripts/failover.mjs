@@ -12,8 +12,9 @@ export function parse(text) {
         if (line.startsWith('#EXTINF:')) meta = line
         if (!meta || !/^https?:\/\//.test(line)) continue
         const name = meta.slice(meta.lastIndexOf(',') + 1)
-        if (!channels.has(name)) channels.set(name, {meta, name, urls:[]})
-        const urls = channels.get(name).urls
+        const id=meta.includes('group-title="4K"') ? "4K:"+name : name
+        if (!channels.has(id)) channels.set(id, {meta, name, urls:[]})
+        const urls = channels.get(id).urls
         if (!urls.includes(line)) urls.push(line)
         meta = null
     }
@@ -79,7 +80,8 @@ export async function relay(urls, signal, write, notify=()=>{}) {
 export function currentUrls(channel, rankedPath) {
     if (rankedPath) {
         try {
-            const item=parse(readFileSync(rankedPath,"utf8")).find(c=>c.name===channel.name)
+            const item=parse(readFileSync(rankedPath,"utf8")).find(c=>c.name===channel.name && c.meta.includes('group-title="4K"')===!!channel.meta?.includes('group-title="4K"'))
+            if (!item && channel.meta?.includes('group-title=')) return []
             if (item?.urls.length && item.urls.every(u=>channel.urls.includes(u))) return item.urls
         } catch (err) {
             if (err.code!=="ENOENT") console.warn("Cannot read priority list",err.message)
@@ -95,7 +97,13 @@ export function serve(channels, port=18767, rankedPath) {
         if (req.headers.host !== '127.0.0.1:'+port || !['GET','HEAD'].includes(req.method)) return res.writeHead(403).end()
         if (req.url==='/simple.m3u') {
             res.writeHead(200,{'Content-Type':'audio/x-mpegurl; charset=utf-8','Cache-Control':'no-store'})
-            return res.end(['#EXTM3U',...channels.flatMap((c,i)=>[c.meta,root+'/'+i+'.ts']),''].join('\n'))
+            let visible
+            if (rankedPath) {
+                try { visible=new Set(parse(readFileSync(rankedPath,"utf8")).map(c=>c.meta)) }
+                catch (err) { if(err.code!=="ENOENT") console.warn(err.message) }
+            }
+            const entries=channels.flatMap((c,i)=>visible && !visible.has(c.meta)?[]:[c.meta,root+'/'+i+'.ts'])
+            return res.end(['#EXTM3U',...entries,''].join('\n'))
         }
         const ch=channels[req.url.match(/^\/(\d+)\.ts$/)?.[1]]
         if (!ch) return res.writeHead(404).end()
