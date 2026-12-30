@@ -1,3 +1,4 @@
+import { freetv_sources } from "./freetv_source"
 export * from "./epg_pw"
 export * from "./iptv_org"
 export * from "./yang_m3u"
@@ -21,6 +22,7 @@ import {
 } from "."
 
 export const sources = [
+    ...freetv_sources,
     ...fanmingming_live_sources,
     ...yuechan_live_sources,
     // 2026-12-22 禁用：cymz6/AutoIPTV-Hotel 上游长期不可用（抽样 0/10 可达）
