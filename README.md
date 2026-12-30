@@ -75,7 +75,7 @@ You can also use the services provided by Mirror Sites Matrix! See <https://m3u.
 | 51zmt.top cc | [51zmt_cc.xml](/epg/51zmt_cc.xml) | ✅ |
 | 51zmt.top difang | [51zmt_df.xml](/epg/51zmt_df.xml) | ✅ |
 
-Updated at **Wed Dec 30 2026 02:18:55 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 30 2026 02:28:34 GMT+0000 (Coordinated Universal Time)**
 
 See <https://sunj92.github.io/iptv-sources> to get more.
 
