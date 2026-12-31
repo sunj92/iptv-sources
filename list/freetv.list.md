@@ -195,4 +195,4 @@
 | 189 | 钱江都市 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8> |
 | 190 | 南国都市 | tencentplay.gztv.com | <https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de> |
 
-Updated at **Thu Dec 31 2026 17:38:25 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 31 2026 22:59:02 GMT+0000 (Coordinated Universal Time)**
