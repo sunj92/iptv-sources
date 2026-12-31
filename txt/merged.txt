@@ -449,10 +449,13 @@ CCTV-13_新闻,https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/in
 CCTV-14_少儿,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV-14_少儿,http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-14_少儿,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14
+CCTV-14_少儿,http://j.s.bkpcp.top/jj/cctv14
 CCTV-15_音乐,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 CCTV-15_音乐,http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-15_音乐,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15
 CCTV-16_奥林匹克,http://183.129.255.66:8480/hls/17/index.m3u8
 CCTV-16_奥林匹克,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-16_奥林匹克,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
 CCTV-17_农业农村,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV-17_农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
 CCTV-17_农业农村,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?BR=td

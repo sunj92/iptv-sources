@@ -5,7 +5,6 @@ General,#genre#
 CCTV-1_(720p),http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV-4K_HD_(1080p),http://198.204.240.250:82/live/cctv4k.m3u8
 Chaozhou_Public_Channel,http://113.64.146.48:1688/hls/4/index.m3u8
-Guizhou_TV_(2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 Jiangsu_City_Channel_(576p),http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
 Jiangsu_Public_&_News_Channel_(576p),http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG
 Kangba_TV,http://110.185.237.164:8888/hls/30/index.m3u8
@@ -29,7 +28,6 @@ Undefined,#genre#
 CCTV-8K_HD_(1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-Culture_of_Quality_SD_(1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
 Chaozhou_Comprehensive_Channel,http://27.41.251.17:1080/hls/503/index.m3u8
-Hunan_TV_(2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 Xinjiang_TV_8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 Music,#genre#
 CCTV-11_(720p),http://74.91.26.218:82/live/cctv11hd.m3u8
