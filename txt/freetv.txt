@@ -60,6 +60,7 @@ CCTV-15_音乐,http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playl
 CCTV-15_音乐,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15
 CCTV-16_奥林匹克,http://183.129.255.66:8480/hls/17/index.m3u8
 CCTV-16_奥林匹克,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-16_奥林匹克,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
 CCTV-17_农业农村,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV-17_农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
 CCTV-17_农业农村,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?BR=td
@@ -99,6 +100,7 @@ CGTN_Documentary,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 河南卫视,http://60.187.244.18:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视,http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0
 河南卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+河南卫视,http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws
 湖北卫视,http://1.192.247.121:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视,http://101.27.17.233:4080/hls/46/index.m3u8
 湖北卫视,http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
