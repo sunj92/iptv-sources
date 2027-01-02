@@ -43,137 +43,137 @@
 | 37 | CCTV-9 纪录 | ldocctvwbcdtxy.liveplay.myqcloud.com | <https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv9_1_td.m3u8> |
 | 38 | CCTV-10 科教 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8> |
 | 39 | CCTV-10 科教 | IPv4 直链 | <http://101.66.194.149:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 40 | CCTV-11 戏曲 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8> |
-| 41 | CCTV-11 戏曲 | IPv4 直链 | <http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 42 | CCTV-11 戏曲 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11> |
-| 43 | CCTV-11 戏曲 | j.s.bkpcp.top | <http://j.s.bkpcp.top/jj/cctv11> |
-| 44 | CCTV-11 戏曲 | ldocctvwbcdcnc.v.wscdns.com | <https://ldocctvwbcdcnc.v.wscdns.com/ldocctvwbcd/cdrmldcctv11_1_720P/playlist.m3u8?wsApp=HLS> |
-| 45 | CCTV-12 社会与法 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8> |
-| 46 | CCTV-12 社会与法 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12> |
-| 47 | CCTV-12 社会与法 | j.s.bkpcp.top | <http://j.s.bkpcp.top/jj/cctv12> |
-| 48 | CCTV-13 新闻 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8> |
-| 49 | CCTV-13 新闻 | IPv4 直链 | <http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 50 | CCTV-13 新闻 | ldncctvwbcdks.v.kcdnvip.com | <https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td> |
-| 51 | CCTV-14 少儿 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8> |
-| 52 | CCTV-14 少儿 | IPv4 直链 | <http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 53 | CCTV-14 少儿 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14> |
-| 54 | CCTV-15 音乐 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8> |
-| 55 | CCTV-15 音乐 | IPv4 直链 | <http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 56 | CCTV-16 奥林匹克 | IPv4 直链 | <http://183.129.255.66:8480/hls/17/index.m3u8> |
-| 57 | CCTV-16 奥林匹克 | IPv4 直链 | <http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 58 | CCTV-16 奥林匹克 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16> |
-| 59 | CCTV-17 农业农村 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8> |
-| 60 | CCTV-17 农业农村 | IPv4 直链 | <http://183.129.255.66:8480/hls/18/index.m3u8> |
-| 61 | CCTV-17 农业农村 | ldocctvwbcdbd.a.bdydns.com | <https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?BR=td> |
-| 62 | CGTN | CGTN | <https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8> |
-| 63 | CGTN | CGTN | <https://english-livebkali.cgtn.com/live/encgtn.m3u8> |
-| 64 | CGTN Documentary | CGTN | <https://english-livebkali.cgtn.com/live/doccgtn.m3u8> |
-| 65 | CGTN Documentary | CGTN | <https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8> |
-| 66 | 风云音乐 | IPv4 直链 | <http://173.208.212.130:8181/1080p/fyyy.m3u8> |
-| 67 | 风云音乐 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 68 | 央视台球 | IPv4 直链 | <http://122.141.60.94:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 69 | 东方卫视 | bp-resource-dfl.bestv.cn | <https://bp-resource-dfl.bestv.cn/148/3/video.m3u8> |
-| 70 | 东方卫视 | IPv4 直链 | <http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 71 | 东方卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws> |
-| 72 | 东方卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8> |
-| 73 | 东方卫视 | by4.nty.tv189.cn | <http://by4.nty.tv189.cn/live/tm-xpdfws-2000k.m3u8> |
-| 74 | 江苏卫视 | IPv4 直链 | <http://101.27.17.233:4080/hls/23/index.m3u8> |
-| 75 | 江苏卫视 | IPv4 直链 | <http://101.66.194.149:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 76 | 江苏卫视 | IPv4 直链 | <http://101.66.198.154:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 77 | 江苏卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8> |
-| 78 | 广东卫视 | IPv4 直链 | <http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 79 | 广东卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1000_1.m3u8> |
-| 80 | 广东卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=gdws> |
-| 81 | 广东卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8> |
-| 82 | 北京卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1063_1.m3u8> |
-| 83 | 北京卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 84 | 北京卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws> |
-| 85 | 北京卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8> |
-| 86 | 辽宁卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1055_1.m3u8> |
-| 87 | 辽宁卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 88 | 辽宁卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8> |
-| 89 | 江西卫视 | IPv4 直链 | <http://183.162.120.239:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 90 | 江西卫视 | IPv4 直链 | <http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 91 | 江西卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 92 | 江西卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8> |
-| 93 | 河南卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 94 | 河南卫视 | IPv4 直链 | <http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 95 | 河南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8> |
-| 96 | 河南卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws> |
-| 97 | 湖北卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 98 | 湖北卫视 | IPv4 直链 | <http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 99 | 湖北卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8> |
-| 100 | 吉林卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 101 | 吉林卫视 | IPv4 直链 | <http://101.66.194.149:85/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 102 | 吉林卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8> |
-| 103 | 东南卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 104 | 东南卫视 | IPv4 直链 | <http://120.198.86.251:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 105 | 东南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8> |
-| 106 | 海南卫视 | IPv4 直链 | <http://113.9.165.223:9003/hls/48/index.m3u8> |
-| 107 | 海南卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 108 | 海南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8> |
-| 109 | 海南卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws> |
-| 110 | 重庆卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 111 | 重庆卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1058_1.m3u8> |
-| 112 | 重庆卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8> |
-| 113 | 三沙卫视 | 老友网 | <https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8> |
-| 114 | 三沙卫视 | IPv4 直链 | <http://122.141.60.94:8888/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 115 | 湖南卫视 | hlsal-ldvt.qing.mgtv.com | <http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8> |
-| 116 | 湖南卫视 | IPv4 直链 | <http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 117 | 湖南卫视 | hlsal-ldvt.qing.mgtv.com | <http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8> |
-| 118 | 湖南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8> |
-| 119 | 湖南卫视 | ottalhd.qing.mgtv.com | <http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts> |
-| 120 | 深圳卫视 | IPv4 直链 | <http://110.241.189.123:808/hls/23/index.m3u8> |
-| 121 | 深圳卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 122 | 深圳卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws> |
+| 40 | CCTV-10 科教 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv10> |
+| 41 | CCTV-11 戏曲 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8> |
+| 42 | CCTV-11 戏曲 | IPv4 直链 | <http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 43 | CCTV-11 戏曲 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11> |
+| 44 | CCTV-11 戏曲 | j.s.bkpcp.top | <http://j.s.bkpcp.top/jj/cctv11> |
+| 45 | CCTV-11 戏曲 | ldocctvwbcdcnc.v.wscdns.com | <https://ldocctvwbcdcnc.v.wscdns.com/ldocctvwbcd/cdrmldcctv11_1_720P/playlist.m3u8?wsApp=HLS> |
+| 46 | CCTV-12 社会与法 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8> |
+| 47 | CCTV-12 社会与法 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12> |
+| 48 | CCTV-12 社会与法 | j.s.bkpcp.top | <http://j.s.bkpcp.top/jj/cctv12> |
+| 49 | CCTV-13 新闻 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8> |
+| 50 | CCTV-13 新闻 | IPv4 直链 | <http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 51 | CCTV-13 新闻 | ldncctvwbcdks.v.kcdnvip.com | <https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td> |
+| 52 | CCTV-14 少儿 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8> |
+| 53 | CCTV-14 少儿 | IPv4 直链 | <http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 54 | CCTV-14 少儿 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14> |
+| 55 | CCTV-15 音乐 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8> |
+| 56 | CCTV-15 音乐 | IPv4 直链 | <http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 57 | CCTV-16 奥林匹克 | IPv4 直链 | <http://183.129.255.66:8480/hls/17/index.m3u8> |
+| 58 | CCTV-16 奥林匹克 | IPv4 直链 | <http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 59 | CCTV-16 奥林匹克 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16> |
+| 60 | CCTV-17 农业农村 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8> |
+| 61 | CCTV-17 农业农村 | IPv4 直链 | <http://183.129.255.66:8480/hls/18/index.m3u8> |
+| 62 | CCTV-17 农业农村 | ldocctvwbcdbd.a.bdydns.com | <https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?BR=td> |
+| 63 | CGTN | CGTN | <https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8> |
+| 64 | CGTN | CGTN | <https://english-livebkali.cgtn.com/live/encgtn.m3u8> |
+| 65 | CGTN Documentary | CGTN | <https://english-livebkali.cgtn.com/live/doccgtn.m3u8> |
+| 66 | CGTN Documentary | CGTN | <https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8> |
+| 67 | 风云音乐 | IPv4 直链 | <http://173.208.212.130:8181/1080p/fyyy.m3u8> |
+| 68 | 风云音乐 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 69 | 央视台球 | IPv4 直链 | <http://122.141.60.94:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 70 | 东方卫视 | bp-resource-dfl.bestv.cn | <https://bp-resource-dfl.bestv.cn/148/3/video.m3u8> |
+| 71 | 东方卫视 | IPv4 直链 | <http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 72 | 东方卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws> |
+| 73 | 东方卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8> |
+| 74 | 东方卫视 | by4.nty.tv189.cn | <http://by4.nty.tv189.cn/live/tm-xpdfws-2000k.m3u8> |
+| 75 | 江苏卫视 | IPv4 直链 | <http://101.27.17.233:4080/hls/23/index.m3u8> |
+| 76 | 江苏卫视 | IPv4 直链 | <http://101.66.194.149:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 77 | 江苏卫视 | IPv4 直链 | <http://101.66.198.154:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 78 | 江苏卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8> |
+| 79 | 广东卫视 | IPv4 直链 | <http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 80 | 广东卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1000_1.m3u8> |
+| 81 | 广东卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=gdws> |
+| 82 | 广东卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8> |
+| 83 | 北京卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1063_1.m3u8> |
+| 84 | 北京卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 85 | 北京卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws> |
+| 86 | 北京卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8> |
+| 87 | 辽宁卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1055_1.m3u8> |
+| 88 | 辽宁卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 89 | 辽宁卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8> |
+| 90 | 江西卫视 | IPv4 直链 | <http://183.162.120.239:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 91 | 江西卫视 | IPv4 直链 | <http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 92 | 江西卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 93 | 江西卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8> |
+| 94 | 河南卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 95 | 河南卫视 | IPv4 直链 | <http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 96 | 河南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8> |
+| 97 | 河南卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws> |
+| 98 | 湖北卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 99 | 湖北卫视 | IPv4 直链 | <http://60.187.244.200:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 100 | 湖北卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8> |
+| 101 | 湖北卫视 | IPv4 直链 | <http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 102 | 吉林卫视 | IPv4 直链 | <http://183.11.239.36:808/hls/10/index.m3u8> |
+| 103 | 吉林卫视 | IPv4 直链 | <http://61.143.43.2:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 104 | 吉林卫视 | IPv4 直链 | <http://101.66.194.149:85/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 105 | 吉林卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8> |
+| 106 | 东南卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 107 | 东南卫视 | IPv4 直链 | <http://120.198.86.251:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 108 | 东南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8> |
+| 109 | 海南卫视 | IPv4 直链 | <http://113.9.165.223:9003/hls/48/index.m3u8> |
+| 110 | 海南卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 111 | 海南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8> |
+| 112 | 海南卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws> |
+| 113 | 重庆卫视 | IPv4 直链 | <http://60.187.244.18:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 114 | 重庆卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1058_1.m3u8> |
+| 115 | 重庆卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8> |
+| 116 | 三沙卫视 | 老友网 | <https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8> |
+| 117 | 三沙卫视 | IPv4 直链 | <http://122.141.60.94:8888/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 118 | 湖南卫视 | hlsal-ldvt.qing.mgtv.com | <http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8> |
+| 119 | 湖南卫视 | IPv4 直链 | <http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 120 | 湖南卫视 | hlsal-ldvt.qing.mgtv.com | <http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8> |
+| 121 | 湖南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8> |
+| 122 | 湖南卫视 | ottalhd.qing.mgtv.com | <http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts> |
 | 123 | 深圳卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8> |
-| 124 | 四川卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 125 | 四川卫视 | IPv4 直链 | <http://101.66.194.243:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 126 | 四川卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8> |
-| 127 | 贵州卫视 | IPv4 直链 | <http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0> |
-| 128 | 贵州卫视 | IPv4 直链 | <http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 129 | 贵州卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8> |
-| 130 | 贵州卫视 | qnhi-hls.gzstv.com | <https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8> |
-| 131 | 贵州卫视 | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
-| 132 | 安徽卫视 | IPv4 直链 | <http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8> |
-| 133 | 安徽卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 134 | 安徽卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8> |
-| 135 | 天津卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 136 | 天津卫视 | IPv4 直链 | <http://123.159.70.169:85/tsfile/live/1040_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 137 | 天津卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8> |
-| 138 | 山西卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 124 | 深圳卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws> |
+| 125 | 四川卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 126 | 四川卫视 | IPv4 直链 | <http://101.66.194.243:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 127 | 四川卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8> |
+| 128 | 贵州卫视 | IPv4 直链 | <http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0> |
+| 129 | 贵州卫视 | IPv4 直链 | <http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 130 | 贵州卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8> |
+| 131 | 贵州卫视 | qnhi-hls.gzstv.com | <https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8> |
+| 132 | 贵州卫视 | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
+| 133 | 安徽卫视 | IPv4 直链 | <http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8> |
+| 134 | 安徽卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 135 | 安徽卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8> |
+| 136 | 天津卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 137 | 天津卫视 | IPv4 直链 | <http://123.159.70.169:85/tsfile/live/1040_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 138 | 天津卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8> |
 | 139 | 山西卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8> |
-| 140 | 甘肃卫视 | live.gstv.com.cn | <https://live.gstv.com.cn/live/oxfhvoy.m3u8> |
-| 141 | 甘肃卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8> |
-| 142 | 河北卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8> |
-| 143 | 河北卫视 | event.pull.hebtv.com | <https://event.pull.hebtv.com/live/live101.m3u8> |
-| 144 | 黑龙江卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8> |
-| 145 | 黑龙江卫视 | idclive.hljtv.com:4430 | <https://idclive.hljtv.com:4430/live/hljws_own.m3u8> |
-| 146 | 广西卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8> |
-| 147 | 广西卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 148 | 山东卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8> |
-| 149 | 山东卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 150 | 云南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8> |
-| 151 | 浙江卫视 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8> |
-| 152 | 浙江卫视 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8> |
-| 153 | 浙江卫视 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel4k2160p.m3u8> |
-| 154 | 浙江卫视 | IPv4 直链 | <http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0> |
-| 155 | 浙江卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 156 | 浙江卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws> |
-| 157 | 浙江卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8> |
-| 158 | 宁夏卫视 | IPv4 直链 | <http://101.27.17.233:4080/hls/32/index.m3u8> |
-| 159 | 宁夏卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1056_1.m3u8> |
-| 160 | 宁夏卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 161 | 宁夏卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8> |
-| 162 | 宁夏卫视 | hls.nxhhy.cn | <https://hls.nxhhy.cn/live/nxws1M.m3u8> |
-| 163 | 厦门卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8> |
-| 164 | 厦门卫视 | IPv4 直链 | <http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8> |
-| 165 | 兵团卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8> |
-| 166 | 青海卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0> |
-| 167 | 青海卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1057_1.m3u8> |
-| 168 | 青海卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 140 | 山西卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 141 | 山西卫视 | IPv4 直链 | <http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 142 | 甘肃卫视 | live.gstv.com.cn | <https://live.gstv.com.cn/live/oxfhvoy.m3u8> |
+| 143 | 甘肃卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8> |
+| 144 | 河北卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8> |
+| 145 | 河北卫视 | event.pull.hebtv.com | <https://event.pull.hebtv.com/live/live101.m3u8> |
+| 146 | 黑龙江卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8> |
+| 147 | 黑龙江卫视 | idclive.hljtv.com:4430 | <https://idclive.hljtv.com:4430/live/hljws_own.m3u8> |
+| 148 | 广西卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8> |
+| 149 | 广西卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 150 | 山东卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8> |
+| 151 | 山东卫视 | IPv4 直链 | <http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 152 | 云南卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8> |
+| 153 | 浙江卫视 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8> |
+| 154 | 浙江卫视 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8> |
+| 155 | 浙江卫视 | 浙江广播电视集团 | <https://ali-xwl.cztv.com/live/channel4k2160p.m3u8> |
+| 156 | 浙江卫视 | IPv4 直链 | <http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0> |
+| 157 | 浙江卫视 | cdn6.bkpcp.top | <http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws> |
+| 158 | 浙江卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8> |
+| 159 | 宁夏卫视 | IPv4 直链 | <http://101.27.17.233:4080/hls/32/index.m3u8> |
+| 160 | 宁夏卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1056_1.m3u8> |
+| 161 | 宁夏卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 162 | 宁夏卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8> |
+| 163 | 宁夏卫视 | hls.nxhhy.cn | <https://hls.nxhhy.cn/live/nxws1M.m3u8> |
+| 164 | 厦门卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8> |
+| 165 | 厦门卫视 | IPv4 直链 | <http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8> |
+| 166 | 兵团卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8> |
+| 167 | 青海卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 168 | 青海卫视 | IPv4 直链 | <http://120.198.84.146:9901/tsfile/live/1057_1.m3u8> |
 | 169 | 青海卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8> |
-| 170 | 新疆卫视 | IPv4 直链 | <http://1.192.247.121:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 170 | 新疆卫视 | IPv4 直链 | <http://112.99.193.34:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0> |
 | 171 | 新疆卫视 | IPv4 直链 | <http://122.141.60.94:8888/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0> |
 | 172 | 新疆卫视 | IPv4 直链 | <http://182.207.218.94:998/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0> |
 | 173 | 新疆卫视 | shangyan-livod-cdn.cmsrict.com | <https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8> |
@@ -181,4 +181,4 @@
 | 175 | 南国都市 | tencentplay.gztv.com | <https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de> |
 | 176 | 南国都市 | tencentplaybusiness.gztv.com | <https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8> |
 
-Updated at **Sat Jan 02 2027 02:21:00 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sat Jan 02 2027 10:59:37 GMT+0000 (Coordinated Universal Time)**
