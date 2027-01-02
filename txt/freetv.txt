@@ -38,7 +38,6 @@ CCTV-9_纪录,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCT
 CCTV-9_纪录,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv9_1_td.m3u8
 CCTV-10_科教,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 CCTV-10_科教,http://101.66.194.149:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-10_科教,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv10
 CCTV-11_戏曲,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 CCTV-11_戏曲,http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-11_戏曲,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11
@@ -49,15 +48,12 @@ CCTV-12_社会与法,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12
 CCTV-12_社会与法,http://j.s.bkpcp.top/jj/cctv12
 CCTV-13_新闻,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV-13_新闻,http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-13_新闻,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13
 CCTV-13_新闻,https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td
 CCTV-14_少儿,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 CCTV-14_少儿,http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-14_少儿,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14
-CCTV-14_少儿,http://j.s.bkpcp.top/jj/cctv14
 CCTV-15_音乐,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 CCTV-15_音乐,http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-15_音乐,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15
 CCTV-16_奥林匹克,http://183.129.255.66:8480/hls/17/index.m3u8
 CCTV-16_奥林匹克,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16_奥林匹克,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16
@@ -102,11 +98,9 @@ CGTN_Documentary,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 河南卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 河南卫视,http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws
 湖北卫视,http://1.192.247.121:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北卫视,http://101.27.17.233:4080/hls/46/index.m3u8
 湖北卫视,http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 湖北卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 吉林卫视,http://1.192.247.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-吉林卫视,http://101.27.17.233:4080/hls/48/index.m3u8
 吉林卫视,http://101.66.194.149:85/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 吉林卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 东南卫视,http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -128,7 +122,6 @@ CGTN_Documentary,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 湖南卫视,http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts
 深圳卫视,http://110.241.189.123:808/hls/23/index.m3u8
 深圳卫视,http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-深圳卫视,http://101.27.17.233:4080/hls/22/index.m3u8
 深圳卫视,http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws
 深圳卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 四川卫视,http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -146,7 +139,6 @@ CGTN_Documentary,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 天津卫视,http://123.159.70.169:85/tsfile/live/1040_1.m3u8?key=txiptv&playlive=0&authid=0
 天津卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 山西卫视,http://1.192.247.121:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://101.27.17.233:4080/hls/49/index.m3u8
 山西卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
 甘肃卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
